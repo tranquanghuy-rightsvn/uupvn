@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Webcake - Tiêu chuẩn mới trong thiết kế website</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<div id="app">
+
+<!-- ==================== Header ==================== -->
+<header class="site-header" id="site-header">
+  <div class="container-custom">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="Webcake">
+        <span class="logo-mark">{{SVG:00}}</span>
+        <span class="logo-word">{{SVG:01}}</span>
+      </a>
+
+      <nav class="header-menu">
+        <a href="#">
+          <span>Kho giao diện</span>
+        </a>
+        <div>
+          <span>Sản phẩm</span>
+        </div>
+        <a href="#">
+          <span>Bảng giá</span>
+        </a>
+        <a href="#">
+          <span>Hỗ trợ</span>
+        </a>
+      </nav>
+
+      <div class="header-action">
+        <button class="lang-btn" type="button">
+          {{SVG:02}}
+          <span>vi</span>
+        </button>
+        <div class="header-cta">
+          <button class="btn btn-ghost" type="button">Đăng nhập</button>
+          <button class="btn btn-primary" type="button">Đăng ký</button>
+        </div>
+      </div>
+
+      <button class="header-burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false">{{SVG:03}}</button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head">
+    <a href="index.html" class="header-logo" aria-label="Webcake">
+      <span class="logo-mark">{{SVG:00}}</span>
+      <span class="logo-word">{{SVG:01}}</span>
+    </a>
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Đóng menu">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>
+    </button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="#">Kho giao diện</a>
+    <a href="#">Sản phẩm</a>
+    <a href="#">Bảng giá</a>
+    <a href="#">Hỗ trợ</a>
+  </nav>
+  <div class="drawer-cta">
+    <button class="btn btn-ghost" type="button">Đăng nhập</button>
+    <button class="btn btn-primary" type="button">Đăng ký</button>
+  </div>
+</aside>
+
+<main class="page-main">
+
+  <!-- ==================== 1. Hero ==================== -->
+  <section class="hero" id="section-info">
+    <div class="hero-wash"></div>
+
+    <div class="hero-orb hero-orb-1"><img src="images/hero-orb-1.webp" alt="" width="556" height="556"></div>
+    <div class="hero-orb hero-orb-2"><img src="images/hero-orb-2.webp" alt="" width="565" height="565"></div>
+    <div class="hero-orb hero-orb-3"><img src="images/hero-orb-3.webp" alt="" width="150" height="150"></div>
+    <div class="hero-orb hero-orb-4"><img src="images/hero-orb-4.webp" alt="" width="110" height="110"></div>
+
+    <div class="hero-glow" aria-hidden="true">
+      <span class="glow-a"></span>
+      <span class="glow-b"></span>
+    </div>
+
+    <div class="container-custom">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span>Một sản phẩm của</span>
+          <img src="images/pancake-logo.png" alt="Pancake" width="368" height="96">
+        </div>
+
+        <div class="hero-heading">
+          <h1>Tiêu chuẩn mới trong thiết kế</h1>
+          <h1 class="wipe">Landing Page &amp; Storefront</h1>
+          <div class="hero-sub">
+            <div>Thiết kế Landing Page nhanh chóng kết hợp</div>
+            <div>Xây dựng Storefront đầy đủ tính năng</div>
+          </div>
+        </div>
+
+        <div class="btn-dark btn-shine">
+          <div>Dùng thử miễn phí</div>
+        </div>
+      </div>
+
+      <div class="hero-shot-wrap">
+        <div class="hero-shot">
+          <img src="images/hero-builder.webp" alt="Trình thiết kế Webcake" width="2491" height="1558">
+
+          <div class="blur-stack left" aria-hidden="true">
+            <div class="blur-card tier-1" style="--time:.2s;--delay:.6s;--ty:-50%"></div>
+            <div class="blur-card tier-2" style="--time:.3s;--delay:.3s;--ty:-50%"></div>
+            <div class="blur-card" style="--time:.3s"></div>
+          </div>
+          <div class="blur-stack right" aria-hidden="true">
+            <div class="blur-card tier-1" style="--time:.2s;--delay:.6s;--ty:-50%"></div>
+            <div class="blur-card tier-2" style="--time:.3s;--delay:.3s;--ty:-50%"></div>
+            <div class="blur-card" style="--time:.3s"></div>
+          </div>
+
+          <div class="hero-float f-left"><img src="images/hero-builder-left.webp" alt="" loading="lazy" width="742" height="2564"></div>
+          <div class="hero-float f-right"><img src="images/hero-builder-right.webp" alt="" loading="lazy" width="821" height="2500"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 2. Two solutions in one platform ==================== -->
+  <section>
+    <div class="solutions section-pad">
+      <div class="container-custom">
+        <div class="eyebrow-row">
+          <span class="spark">{{SVG:04}}</span>
+          <h3 class="eyebrow grad-text" style="--g-angle:115deg;--grad-mint:#6effce;--g-from:-44.52%;--g-to-color:#00af57;--g-to:86.11%">Đặc điểm nổi bật</h3>
+        </div>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline">Hai giải pháp&nbsp;</span>
+          <span class="headline grad-text" style="--g-angle:91deg;--g-from:-45.66%;--g-to-color:var(--grad-teal);--g-to:78.15%">trong một nền tảng</span>
+        </h2>
+
+        <div class="solution-row" data-reveal>
+          <div class="solution-art">
+            <div class="solution-collage">
+              <img src="images/feat-lp-main.webp" alt="" loading="lazy" width="1226" height="806">
+              <div class="pin pin-right"><img src="images/feat-lp-side-right.webp" alt="" loading="lazy" width="240" height="813"></div>
+              <div class="pin pin-left"><img src="images/feat-lp-side-left.webp" alt="" loading="lazy" width="292" height="784"></div>
+              <div class="pin pin-drag"><img src="images/feat-lp-drag.webp" alt="" loading="lazy" width="516" height="400"></div>
+            </div>
+          </div>
+          <div class="solution-copy">
+            <h4 class="block-title">Trình tạo Landing Page dễ dàng</h4>
+            <div class="card-text">Khởi chạy Landing Page của bạn trong 10 phút, không cần kinh nghiệm lập trình.</div>
+            <div class="solution-point">
+              {{SVG:05}}
+              <h5 class="card-title">Đơn giản hoá</h5>
+              <div class="card-text">Chỉ cần vài thao tác để thiết kế một Landing Page, đơn giản hóa quy trình, hiệu suất cao: Tăng gấp 5 lần tốc độ, tiết kiệm 30% nhân lực,…</div>
+            </div>
+            <div class="solution-point">
+              {{SVG:06}}
+              <h5 class="card-title">Thiết kế ấn tượng</h5>
+              <div class="card-text">Landing Page có độ tùy biến cao, dễ dàng chỉnh sửa để phù hợp với các chiển dịnh quảng cáo đa kênh</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="solution-row reverse" data-reveal>
+          <div class="solution-copy">
+            <h4 class="block-title">Trang web đầy đủ tính năng, dễ sử dụng</h4>
+            <div class="card-text">Hành trình số hóa doanh nghiệp của bạn chưa bao giờ dễ dàng hơn với trình tạo Storefront đầy đủ tính năng của chúng tôi.</div>
+            <div class="solution-point">
+              {{SVG:07}}
+              <h5 class="card-title">Đầy đủ tính năng</h5>
+              <div class="card-text">Nếu giải pháp Landing Page giúp bạn tạo các trang đơn lẻ nhanh chóng thì giải pháp Storefront sẽ cung cấp đầy đủ công cụ để xây dựng một website toàn diện</div>
+            </div>
+            <div class="solution-point">
+              {{SVG:08}}
+              <h5 class="card-title">Tối ưu hiệu suất</h5>
+              <div class="card-text">Storefront truy cập nhanh, tối ưu chỉ số, SEO, phù hợp với mọi loại màn hình</div>
+            </div>
+          </div>
+          <div class="solution-art">
+            <img src="images/feat-sf-main.webp" alt="" loading="lazy" width="1346" height="1076">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. Core benefits ==================== -->
+  <section>
+    <div class="benefits section-pad">
+      <div class="container-custom">
+        <h3 class="eyebrow" style="text-align:center">Lợi ích cốt lõi</h3>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline">Tại sao nên chọn&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">Webcake?</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Webcake phù hợp với tất cả đối tượng từ cá nhân, cửa hàng đến doanh nghiệp</div>
+
+        <div class="benefit-grid" data-reveal>
+          <div class="benefit-card span-7 media-last">
+            <div>
+              <h4 class="card-title">Dễ dàng thiết kế và chỉnh sửa</h4>
+              <div class="card-text">Kéo thả để xây dựng trang của bạn, chỉnh sửa theo ý muốn dễ dàng</div>
+            </div>
+            <div class="benefit-media is-fill">
+              <video poster="images/poster-video-drag-drop.jpg" data-src="videos/video-drag-drop.mp4" autoplay loop muted playsinline></video>
+            </div>
+          </div>
+          <div class="benefit-card span-5">
+            <div class="benefit-media">
+              <img src="images/benefit-manage.webp" alt="" loading="lazy" width="1311" height="1173">
+            </div>
+            <div>
+              <h4 class="card-title">Quản lý dễ dàng</h4>
+              <div class="card-text">Quản lý dữ liệu tập trung, đồng bộ đa nền tảng, thống kê, báo cáo theo thời gian thực</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="benefit-grid" data-reveal>
+          <div class="benefit-card span-5">
+            <div class="dial-host">
+              <img src="images/integration-bg.webp" alt="" loading="lazy" width="509" height="391">
+              <div class="dial" aria-hidden="true">
+                <div class="dial-ring"><div class="dial-core"></div></div>
+                <div class="dial-logo">{{SVG:09}}</div>
+                <div class="dial-spin">
+                  <div class="icon icon-pos"><img src="images/integration-pos.webp" alt="" loading="lazy" width="283" height="300"></div>
+                  <div class="icon icon-pay"><img src="images/integration-pay.webp" alt="" loading="lazy" width="300" height="300"></div>
+                  <div class="icon icon-home"><img src="images/integration-home.webp" alt="" loading="lazy" width="292" height="292"></div>
+                  <div class="icon icon-truck"><img src="images/integration-truck.webp" alt="" loading="lazy" width="78" height="77"></div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h4 class="card-title">Tích hợp mạnh mẽ</h4>
+              <div class="card-text">Tích hợp đầy đủ các công cụ: POS, CRM, thanh toán, đơn vị vận chuyển,...</div>
+            </div>
+          </div>
+          <div class="benefit-card span-7">
+            <div class="benefit-media is-fill">
+              <video poster="images/poster-video-custom-solution.jpg" data-src="videos/video-custom-solution.mp4" autoplay loop muted playsinline></video>
+            </div>
+            <div>
+              <h4 class="card-title">Bộ giải pháp tuỳ biến</h4>
+              <div class="card-text">Dành cho các doanh nghiệp có nhu cầu tùy chỉnh riêng để phù hợp với doanh nghiệp</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. Grow your business ==================== -->
+  <section>
+    <div class="grow section-pad">
+      <div class="container-custom">
+        <h3 class="eyebrow" style="text-align:center">Kinh doanh</h3>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Phát triển doanh nghiệp của bạn với&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-250%;--g-to:50%">Webcake</span>
+        </h2>
+
+        <div class="grow-video">
+          <video poster="images/poster-video-business.jpg" data-src="videos/video-business.mp4" autoplay loop muted playsinline></video>
+        </div>
+
+        <div class="grow-cols">
+          <div class="grow-col">
+            <h4 class="card-title">Tối ưu vận hành</h4>
+            <div class="check-list">
+              <div class="check-item"><span class="tick">{{SVG:10}}</span><div class="card-text">Quản lý đồng thời Storefront và Landing Page giúp tiết kiệm nhân lực quản lý</div></div>
+              <div class="check-item"><span class="tick">{{SVG:11}}</span><div class="card-text">Khởi tạo dễ dàng giúp triển khai các chiến dịch quảng cáo nhanh chóng</div></div>
+              <div class="check-item"><span class="tick">{{SVG:12}}</span><div class="card-text">Sửa đổi dễ dàng, giảm thiểu công sức bảo trì Storefront, Landing Page</div></div>
+            </div>
+          </div>
+          <div class="grow-col">
+            <h4 class="card-title">Nâng cao doanh thu</h4>
+            <div class="check-list">
+              <div class="check-item"><span class="tick">{{SVG:13}}</span><div class="card-text">Trang xuất bản có hiệu suất cao giúp tăng tỷ lệ chuyển đổi, gia tăng doanh thu</div></div>
+              <div class="check-item"><span class="tick">{{SVG:14}}</span><div class="card-text">Dễ dàng lựa chọn các thiết kế phù hợp (Landing Page hoặc Storefront) để tối ưu cho từng chiến dịch quảng cáo</div></div>
+              <div class="check-item"><span class="tick">{{SVG:15}}</span><div class="card-text">Nâng cao nhận diện thương hiệu khi tận dụng đồng thời Storefront và Landing Page</div></div>
+            </div>
+          </div>
+          <div class="grow-col">
+            <h4 class="card-title">Quản lý nhân rộng</h4>
+            <div class="check-list">
+              <div class="check-item"><span class="tick">{{SVG:16}}</span><div class="card-text">Đơn giản hóa quy trình vận hành, xây dựng quy trình tự động</div></div>
+              <div class="check-item"><span class="tick">{{SVG:17}}</span><div class="card-text">Theo dõi báo cáo theo thời gian thực, dễ dàng mở rộng quy mô</div></div>
+              <div class="check-item"><span class="tick">{{SVG:18}}</span><div class="card-text">Số hóa doanh nghiệp, đồng bộ hóa quản lý từ đó mở rộng quy mô</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. Security ==================== -->
+  <section>
+    <div class="security section-pad">
+      <div class="container-custom">
+        <h3 class="eyebrow" style="text-align:center">Bảo mật</h3>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Quản lý dữ liệu&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:260%">an toàn và thân thiện</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Webcake cam kết bảo mật dữ liệu khách hàng</div>
+
+        <div class="tri-grid" data-reveal>
+          <div class="plain-card centered">
+            <div class="media"><video poster="images/poster-video-safe-custom.jpg" data-src="videos/video-safe-custom.mp4" autoplay loop muted playsinline></video></div>
+            <h4 class="card-title">Tuỳ chỉnh an toàn</h4>
+            <div class="card-text">Cho phép tuỳ biến code, xây dựng phiên bản của riêng bạn mà không lo lắng về vấn đề bảo mật</div>
+          </div>
+          <div class="plain-card centered">
+            <div class="media"><video poster="images/poster-video-bandwidth.jpg" data-src="videos/video-bandwidth.mp4" autoplay loop muted playsinline></video></div>
+            <h4 class="card-title">Băng thông không giới hạn</h4>
+            <div class="card-text">Không còn lo lắng về các chi phí máy chủ và băng thông phát sinh</div>
+          </div>
+          <div class="plain-card centered">
+            <div class="media"><img src="images/security-lock.webp" alt="" loading="lazy" width="401" height="401"></div>
+            <h4 class="card-title">An toàn và bảo mật</h4>
+            <div class="card-text">Dữ liệu được quản lý phân tán, mã hoá an toàn, SSL miễn phí</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. Integrations ==================== -->
+  <section>
+    <div class="integration section-pad">
+      <div class="container-custom">
+        <h3 class="eyebrow" style="text-align:center">Tích hợp</h3>
+        <div class="headline-row">
+          <h2 class="headline">Kết nối và kho ứng dụng&nbsp;</h2>
+          <h2 class="headline grad-text" style="--g-from:-200%;--g-to:200%">đa dạng</h2>
+        </div>
+        <div class="subhead" style="text-align:center">Phát triển kinh doanh toàn diện với các kết nối, ứng dụng hỗ trợ tiếp thị, bán hàng</div>
+
+        <div class="duo-grid" data-reveal>
+          <div class="plain-card">
+            <div class="media"><img src="images/partner-meta-google.webp" alt="" loading="lazy" width="640" height="252"></div>
+            <h4 class="card-title">Đối tác chính thức của Meta và Google</h4>
+            <div class="card-text">Storefront, Landing Page phù hợp với tiêu chuẩn, dễ dàng bán hàng và tối ưu SEO trên Meta, Google</div>
+          </div>
+          <div class="plain-card">
+            <div class="media"><img src="images/partner-appstore.webp" alt="" loading="lazy" width="640" height="252"></div>
+            <h4 class="card-title">Kho ứng dụng đa dạng</h4>
+            <div class="card-text">Hơn 100 ứng dụng từ tích hợp vận chuyển, bán hàng, marketing, chăm sóc khách hàng giúp bạn lựa chọn dễ dàng theo nhu cầu và tối ưu quản lý</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. Ecosystem ==================== -->
+  <section>
+    <div class="ecosystem section-pad">
+      <div class="ecosystem-glow" aria-hidden="true">
+        <span class="glow-a">{{SVG:19}}</span>
+        <span class="glow-b">{{SVG:20}}</span>
+      </div>
+      <div class="container-custom">
+        <h3 class="eyebrow" style="text-align:center">Trọn bộ giải pháp</h3>
+        <div class="headline-row">
+          <h2 class="headline">Hệ sinh thái&nbsp;</h2>
+          <h2 class="headline grad-text" style="--g-from:-200%;--g-to:200%">đa dạng</h2>
+        </div>
+        <div class="subhead" style="text-align:center">Kết nối, đồng bộ các sản phẩm trong hệ sinh thái mạnh mẽ</div>
+
+        <div class="eco-board">
+          <div class="eco-col">
+            <div class="eco-badge">{{SVG:21}}</div>
+            <div class="eco-badge">{{SVG:22}}</div>
+            <div class="eco-badge">{{SVG:23}}</div>
+            <div class="eco-badge">{{SVG:24}}</div>
+          </div>
+
+          <div class="eco-badge eco-pin eco-mid-a">{{SVG:25}}</div>
+          <div class="eco-badge eco-pin eco-mid-b">{{SVG:26}}</div>
+          <div class="eco-badge eco-pin eco-bot-a">{{SVG:27}}</div>
+          <div class="eco-badge eco-pin eco-bot-b">{{SVG:28}}</div>
+
+          <div class="eco-badge eco-pair">
+            <div style="display:flex">{{SVG:29}}</div>
+            <div style="display:flex">{{SVG:30}}</div>
+          </div>
+
+          <div class="beams-desktop" aria-hidden="true">
+            <i class="beam-h" style="--l:8%;--t:15%;--w:20%;--time:1.5s"></i>
+            <i class="beam-h" style="--l:8%;--t:38%;--w:20%;--time:1.5s;--delay:1.5s"></i>
+            <i class="beam-h" style="--l:8%;--t:61%;--w:20%;--time:1.5s;--delay:3s"></i>
+            <i class="beam-h" style="--l:8%;--t:84%;--w:20%;--time:1.5s;--delay:4.5s"></i>
+            <i class="beam-v up from-bottom" style="--l:28%;--b:15.8%;--h:34%;--time:1.5s;--delay:6s"></i>
+            <i class="beam-v down" style="--l:28%;--t:15%;--h:35%;--time:1.5s;--delay:1.5s"></i>
+            <i class="beam-h" style="--l:28%;--t:50%;--w:18%;--time:1.5s;--delay:3s"></i>
+            <i class="beam-v down from-bottom" style="--l:46%;--b:15.8%;--h:34%;--time:1.5s;--delay:4.5s"></i>
+            <i class="beam-v up" style="--l:46%;--t:15%;--h:35%;--time:1.5s;--delay:6s"></i>
+            <i class="beam-h" style="--l:48%;--t:15%;--w:21%;--time:1.5s;--delay:7.5s"></i>
+            <i class="beam-h" style="--l:48%;--t:84%;--w:21%;--time:1.5s;--delay:9s"></i>
+            <i class="beam-v up from-bottom" style="--l:69%;--b:15.8%;--h:34%;--time:1.5s;--delay:10.5s"></i>
+            <i class="beam-v down" style="--l:69%;--t:15%;--h:35%;--time:1.5s;--delay:7.5s"></i>
+            <i class="beam-h" style="--l:76%;--t:50%;--w:18.5%;--time:1.5s;--delay:9s"></i>
+            <i class="beam-v down from-bottom" style="--l:94.5%;--b:15.8%;--h:34%;--time:1.5s;--delay:10.5s"></i>
+            <i class="beam-v up" style="--l:94.5%;--t:15%;--h:35%;--time:1.5s;--delay:7.5s"></i>
+          </div>
+
+          <div class="beams-mobile" aria-hidden="true">
+            <i class="beam-v down" style="--l:8%;--t:8%;--ml:12%;--mt:10%;--h:18%;--time:1.5s"></i>
+            <i class="beam-v down" style="--l:36%;--t:8%;--ml:37.5%;--mt:10%;--h:18%;--time:1.5s;--delay:1.5s"></i>
+            <i class="beam-v down" style="--l:64%;--t:8%;--ml:63%;--mt:10%;--h:18%;--time:1.5s;--delay:3s"></i>
+            <i class="beam-v down" style="--l:92.2%;--t:8%;--ml:88.2%;--mt:10%;--h:18%;--time:1.5s;--delay:4.5s"></i>
+            <i class="beam-h" style="--l:8%;--t:26%;--ml:12%;--mt:28%;--w:42.5%;--time:1.5s;--delay:1.5s"></i>
+            <i class="beam-h rev" style="--l:50%;--t:26%;--ml:50.2%;--mt:28%;--w:42.5%;--time:1.5s;--delay:1.5s"></i>
+            <i class="beam-v down" style="--l:50%;--t:26%;--mt:28%;--h:21.5%;--time:1.5s;--delay:3s"></i>
+            <i class="beam-h rev" style="--l:8%;--t:47.5%;--ml:12%;--mt:49.5%;--w:42.5%;--time:1.5s;--delay:4.5s"></i>
+            <i class="beam-h" style="--l:50%;--t:47.5%;--ml:50.2%;--mt:49.5%;--w:42.5%;--time:1.5s;--delay:4.5s"></i>
+            <i class="beam-v down" style="--l:8%;--t:49.5%;--ml:12%;--mt:48.5%;--h:21.5%;--time:1.5s;--delay:6s"></i>
+            <i class="beam-v down" style="--l:92.2%;--t:49.5%;--ml:88.2%;--mt:48.5%;--h:21.5%;--time:1.5s;--delay:6s"></i>
+            <i class="beam-h" style="--l:8%;--t:71%;--ml:12%;--mt:70%;--w:42.5%;--time:1.5s;--delay:7.5s"></i>
+            <i class="beam-h rev" style="--l:50%;--t:71%;--ml:50.2%;--mt:70%;--w:42.5%;--time:1.5s;--delay:7.5s"></i>
+            <i class="beam-v down" style="--l:50%;--t:75%;--mt:77.5%;--h:20.5%;--mh:16%;--time:1.5s;--delay:9s"></i>
+            <i class="beam-h rev" style="--l:8%;--t:95.5%;--ml:12%;--mt:93.5%;--w:42.5%;--time:1.5s;--delay:10.5s"></i>
+            <i class="beam-h" style="--l:50%;--t:95.5%;--ml:50.2%;--mt:93.5%;--w:42.5%;--time:1.5s;--delay:10.5s"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. Theme library ==================== -->
+  <section>
+    <div class="themes section-pad">
+      <div class="container-custom">
+        <div class="themes-head">
+          <div>
+            <h3 class="eyebrow" style="margin-bottom:10px">Tài nguyên</h3>
+            <div class="headline-row" style="--hl-mb:10.5px">
+              <span class="headline">Kho giao diện&nbsp;</span>
+              <span class="headline grad-text" style="--g-from:-50%;--g-to:150%">đa dạng &amp; phong phú</span>
+            </div>
+            <div class="subhead">Kho giao diện đa dạng và phong phú giúp bạn có thể tuỳ chỉnh và thiết kế theo nhu cầu của mình</div>
+          </div>
+          <a href="#" class="view-all">
+            <button class="view-all-btn" type="button">
+              <div>
+                <div>Xem tất cả</div>
+                {{SVG:31}}
+              </div>
+            </button>
+          </a>
+        </div>
+
+        <div class="theme-grid" data-reveal-grid>
+          <div class="tile-1"><img src="images/theme-1.webp" alt="Giao diện Webcake" loading="lazy" width="1816" height="2940"></div>
+          <div class="tile-2"><img src="images/theme-2.webp" alt="Giao diện Webcake" loading="lazy" width="1816" height="1192"></div>
+          <div class="tile-3"><img src="images/theme-3.webp" alt="Giao diện Webcake" loading="lazy" width="1816" height="1192"></div>
+          <div class="tile-4"><img src="images/theme-4.webp" alt="Giao diện Webcake" loading="lazy" width="3600" height="1599"></div>
+        </div>
+
+        <div class="themes-cta-mobile">
+          <a href="#">
+            <button class="view-all-btn" type="button">
+              <div>
+                <div>Xem tất cả</div>
+                {{SVG:31}}
+              </div>
+            </button>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. Testimonials ==================== -->
+  <section>
+    <div class="feedback section-pad">
+      <div class="feedback-glow" aria-hidden="true">
+        <span>{{SVG:32}}</span>
+        <span class="glow-pill"></span>
+      </div>
+      <div class="container-custom">
+        <div class="eyebrow" style="text-align:center">Phản hồi</div>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline grad-text" style="--g-from:-100%;--g-to:250%">Khách hàng&nbsp;</span>
+          <span class="headline">nói gì về chúng tôi</span>
+        </h2>
+
+        <!-- desktop mosaic -->
+        <div class="fb-mosaic" data-reveal-grid>
+          {{FB_MOSAIC}}
+        </div>
+
+        <!-- carousel below lg -->
+        <div class="fb-carousel" id="fb-carousel">
+          <div class="fb-viewport">
+            <div class="fb-track" id="fb-track">
+              {{FB_SLIDES}}
+            </div>
+          </div>
+          <div class="fb-dots" id="fb-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== Footer ==================== -->
+<footer>
+  <section>
+    <div class="footer-cta">
+      <div class="container-dashboard">
+        <div class="footer-cta-inner">
+          <div class="footer-disc">
+            <div class="footer-title">Sẵn sàng để trải nghiệm</div>
+            <div class="footer-desc">Hãy tham gia Webcake ngay để trải nghiệm những sản phẩm vượt trội mà chúng tôi mang lại cho bạn.</div>
+            <div class="footer-actions">
+              <a class="contact-btn">
+                {{SVG:33}}
+                <span>Liên hệ với chúng tôi</span>
+              </a>
+              <button class="trial-btn" type="button">
+                <div>
+                  <span>Dùng thử ngay</span>
+                  {{SVG:34}}
+                </div>
+              </button>
+            </div>
+
+            <div class="footer-orb footer-logo-orb" aria-hidden="true">{{SVG:35}}</div>
+            <div class="footer-orb orb-l1" aria-hidden="true"><div class="footer-orb-badge">{{SVG:36}}</div></div>
+            <div class="footer-orb orb-l2" aria-hidden="true"><div class="footer-orb-badge">{{SVG:37}}</div></div>
+            <div class="footer-orb orb-l3" aria-hidden="true"><div class="footer-orb-badge">{{SVG:38}}</div></div>
+            <div class="footer-orb orb-r1" aria-hidden="true"><div class="footer-orb-badge">{{SVG:39}}</div></div>
+            <div class="footer-orb orb-r2" aria-hidden="true"><div class="footer-orb-badge">{{SVG:40}}</div></div>
+            <div class="footer-orb orb-r3" aria-hidden="true"><div class="footer-orb-badge">{{SVG:41}}</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="footer-main">
+      <div class="container-dashboard">
+        <div class="footer-cols">
+          <div>
+            <a href="index.html" class="footer-brand" aria-label="Webcake">
+              <span class="logo-mark">{{SVG:42}}</span>
+              <span class="logo-word">{{SVG:43}}</span>
+            </a>
+            <div class="footer-contacts">
+              <div class="footer-contact">
+                {{SVG:44}}
+                <div>
+                  <div class="footer-contact-label">Hotline</div>
+                  <div class="footer-contact-value">1900 888 619</div>
+                </div>
+              </div>
+              <div class="footer-contact">
+                {{SVG:45}}
+                <div>
+                  <div class="footer-contact-label">Hà Nội</div>
+                  <div class="footer-contact-value">Tầng 3, Toà F-Zone 4, Vinhomes Smart City, P. Tây Mỗ, Q. Nam Từ Liêm, TP. Hà Nội</div>
+                </div>
+              </div>
+              <div class="footer-contact">
+                {{SVG:46}}
+                <div>
+                  <div class="footer-contact-label">TP Thanh Hoá</div>
+                  <div class="footer-contact-value">Lô 06, Võ Nguyên Giáp, P. Đông Vệ, TP. Thanh Hóa</div>
+                </div>
+              </div>
+              <div class="footer-contact">
+                {{SVG:47}}
+                <div>
+                  <div class="footer-contact-label">TP Hồ Chí Minh</div>
+                  <div class="footer-contact-value">B2.2E, Tháp Canary, KDC Đảo Kim Cương, 1 Trần Quý Kiên, P. Bình Trưng, TP. Hồ Chí Minh</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div>
+              <h3>Sản phẩm</h3>
+              <ul>
+                <li><a href="https://pancake.vn" target="_blank" rel="noopener">Pancake</a></li>
+                <li><a href="https://pos.pancake.vn" target="_blank" rel="noopener">Pancake POS</a></li>
+                <li><a href="https://botcake.io" target="_blank" rel="noopener">Botcake</a></li>
+                <li><a href="https://crm.pancake.vn" target="_blank" rel="noopener">CRM</a></li>
+                <li><a href="https://pancakework.vn" target="_blank" rel="noopener">Pancake Work</a></li>
+                <li><a href="https://fintab.pancake.vn/" target="_blank" rel="noopener">Fintab</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Liên hệ</h3>
+              <ul>
+                <li><a href="#">Hỗ trợ</a></li>
+                <li><a href="https://affiliate.webcake.io/affiliate-vi" target="_blank" rel="noopener">Affiliate</a></li>
+                <li><a href="https://www.facebook.com/groups/1325536648807786" target="_blank" rel="noopener">Cộng đồng</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Tài liệu</h3>
+              <ul>
+                <li><a href="https://docs.pancake.biz" target="_blank" rel="noopener">Hướng dẫn sử dụng</a></li>
+                <li><a href="#">Điều khoản và chính sách</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-rule"></div>
+
+        <div class="footer-bottom">
+          <div class="footer-copy">© Webcake. All Rights Reserved.</div>
+          <a href="https://www.facebook.com/Webcake.io/" class="footer-social" target="_blank" rel="noopener" aria-label="Facebook">{{SVG:48}}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Lên đầu trang">{{SVG:49}}</button>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/slide.js"></script>
+</body>
+</html>

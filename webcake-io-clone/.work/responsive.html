@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Responsive harness</title>
+<style>
+  body { margin: 0; background: #333; font: 12px/1.4 -apple-system, sans-serif; color: #fff; }
+  .stage { position: relative; }
+  .stage > b { position: absolute; top: 0; left: 0; background: #000; padding: 2px 6px; z-index: 5; }
+  iframe { border: 0; display: block; background: #fff; }
+</style>
+</head>
+<body>
+<div class="stage"><b id="lbl"></b><iframe id="f" src="/index.html"></iframe></div>
+<script>
+  const f = document.getElementById('f');
+  const lbl = document.getElementById('lbl');
+  window.setSize = (w, h) => {
+    f.style.width = w + 'px';
+    f.style.height = h + 'px';
+    lbl.textContent = w + 'x' + h;
+    return w + 'x' + h;
+  };
+  window.probe = () => {
+    const d = f.contentDocument, win = f.contentWindow;
+    const overflow = [];
+    d.querySelectorAll('body *').forEach(el => {
+      if (el.closest('.drawer, .drawer-backdrop')) return;
+      const r = el.getBoundingClientRect();
+      if (r.width > 0 && (r.right > d.documentElement.clientWidth + 1 || r.left < -1)) {
+        overflow.push(el.tagName.toLowerCase() + '.' + String(el.className).split(' ')[0].slice(0, 26) + ' [' + Math.round(r.left) + '..' + Math.round(r.right) + ']');
+      }
+    });
+    return JSON.stringify({
+      vw: win.innerWidth,
+      clientW: d.documentElement.clientWidth,
+      scrollW: d.documentElement.scrollWidth,
+      hasHScroll: d.documentElement.scrollWidth > d.documentElement.clientWidth + 1,
+      docH: d.body.scrollHeight,
+      sections: [...d.querySelectorAll('main > section')].map(s => s.offsetHeight).join(','),
+      burgerVisible: getComputedStyle(d.getElementById('burger')).display !== 'none',
+      menuVisible: getComputedStyle(d.querySelector('.header-menu')).display !== 'none',
+      overflowCount: overflow.length,
+      overflow: overflow.slice(0, 12)
+    }, null, 1);
+  };
+  window.scrollFrame = y => { f.contentWindow.scrollTo(0, y); f.contentWindow.dispatchEvent(new Event('scroll')); return y; };
+  window.frameReady = () => !!(f.contentDocument && f.contentDocument.querySelector('main'));
+  window.applyDiffCss = async () => {
+    const t = await fetch('/.work/diff-clone.js').then(r => r.text());
+    return f.contentWindow.eval(t);
+  };
+</script>
+</body>
+</html>

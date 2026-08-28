@@ -1,0 +1,262 @@
+[
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/05/Khung-logo-tieu-chuan-10.svg",
+  "dest": "images/logo-uup.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/03/Logo-Uup.vn-1-1.svg",
+  "dest": "images/logo-uup-light.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/1-20240712061606-e05yp-removebg-preview.png",
+  "dest": "images/hero-dashboard.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/11/MOCKUP-SAN-PHAM.png",
+  "dest": "images/mockup-1.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/11/MOCKUP-SAN-PHAM-1.png",
+  "dest": "images/mockup-2.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/11/MOCKUP-SAN-PHAM-2.png",
+  "dest": "images/mockup-3.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/09/MOCKUP-SAN-PHAM.png",
+  "dest": "images/mockup-4.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2026/02/sua-web.png",
+  "dest": "images/solution-standard.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2026/02/sua-web-2.png",
+  "dest": "images/solution-professional.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Frame-18843.png",
+  "dest": "images/solution-diagram.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2023/06/anh1.jpg",
+  "dest": "images/office-team.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/09/lms.png",
+  "dest": "images/icon-pain-1.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Group-1.png",
+  "dest": "images/icon-pain-2.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Group-2.png",
+  "dest": "images/icon-pain-3.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Group-3.png",
+  "dest": "images/icon-pain-4.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Group-4.png",
+  "dest": "images/icon-pain-5.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/service-1-1.png",
+  "dest": "images/icon-service-1.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/service-2.png",
+  "dest": "images/icon-service-2.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Service-1.png",
+  "dest": "images/icon-service-3.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/03/Thiet-ke-chua-co-ten.svg",
+  "dest": "images/icon-service-4.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/akar-icons_circle-check-fill.png",
+  "dest": "images/icon-check.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/chi-nga-20230509085735-9-8bw.png",
+  "dest": "images/avatar-nga.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/277767987_4833758066750960_7183963148571281497_n-20230509091000-fbohw.jpg",
+  "dest": "images/avatar-hoa.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/117230085_599273104114495_2686977312186670669_n-20230509090606-q8ov2.jpg",
+  "dest": "images/avatar-lan.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/eCdBYpH-1.png",
+  "dest": "images/avatar-vien.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/09/avt.png",
+  "dest": "images/avatar-thach.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/09/Frame-18652.png",
+  "dest": "images/avatar-quote.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/07/10-1.png",
+  "dest": "images/project-1.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/07/9-1.png",
+  "dest": "images/project-2.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/07/8-1.png",
+  "dest": "images/project-3.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/1539188518_tongquan.png",
+  "dest": "images/case-apax.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/11/Thi%E1%BA%BFt-k%E1%BA%BF-trung-t%C3%A2m-ngo%E1%BA%A1i-ng%E1%BB%AF-Apollo-B%E1%BA%AFc-Ninh-5.jpeg",
+  "dest": "images/case-apollo.jpeg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/12/Untitled1.jpg",
+  "dest": "images/case-solid.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2026/03/work-on-your-grammar.png",
+  "dest": "images/doc-grammar.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2026/03/sach-perfect-ielts.png",
+  "dest": "images/doc-perfect-ielts.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2026/03/bo-sach-hackers-ielts.png",
+  "dest": "images/doc-hackers-ielts.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/aws-logo.png",
+  "dest": "images/tech-aws.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/Google-Cloud-Symbol.png",
+  "dest": "images/tech-gcloud.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/chatgpt-logo-openai-logo-ai-chatbot-chatgpt-copy-space-text-editorial-illustration-free-vector.jpg",
+  "dest": "images/tech-openai.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/th.jpg",
+  "dest": "images/tech-cloudflare.jpg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/logo.webp",
+  "dest": "images/tech-partner-logo.webp"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/akar-icons_facebook-fill.svg",
+  "dest": "images/icon-facebook.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/logos_youtube-icon.svg",
+  "dest": "images/icon-youtube.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2025/03/1.svg",
+  "dest": "images/icon-tiktok.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/akar-icons_location.svg",
+  "dest": "images/icon-location.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/arcticons_mail.svg",
+  "dest": "images/icon-mail.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/carbon_phone.svg",
+  "dest": "images/icon-phone.svg"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/WEBSITE-E-LEARNING-CHI-VOI-0-DONG-2500-x-1250-px-2.png",
+  "dest": "images/bg-elearning.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2022/10/Logo-1.png",
+  "dest": "images/logo-alt.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/1-9.png",
+  "dest": "images/partner-01.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/2-4.png",
+  "dest": "images/partner-02.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/3-7.png",
+  "dest": "images/partner-03.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/4-8.png",
+  "dest": "images/partner-04.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/5-5.png",
+  "dest": "images/partner-05.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/7.png",
+  "dest": "images/partner-06.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/8.png",
+  "dest": "images/partner-07.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/9.png",
+  "dest": "images/partner-08.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/10.png",
+  "dest": "images/partner-09.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/11-1.png",
+  "dest": "images/partner-10.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/12.png",
+  "dest": "images/partner-11.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/13.png",
+  "dest": "images/partner-12.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/14.png",
+  "dest": "images/partner-13.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/15.png",
+  "dest": "images/partner-14.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/16.png",
+  "dest": "images/partner-15.png"
+ },
+ {
+  "url": "https://uup.vn/wp-content/uploads/2024/07/hihi.png",
+  "dest": "images/partner-16.png"
+ }
+]

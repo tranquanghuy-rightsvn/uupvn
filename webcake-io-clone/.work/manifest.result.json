@@ -1,0 +1,192 @@
+[
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/83/68/41/f9/37bfda576229f920f5e1bec9fe61c080029e7d31c0850d4e83ed5dd0-w:110-h:110-l:10997-t:image/png.png",
+    "dest": "images/hero-orb-4.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media-262/5e/49/ff/02/9a2ddabbc9140a315f0bf146e747e4a47c423371ef273793af45ed85-w:368-h:96-l:22270-t:image/png.png",
+    "dest": "images/pancake-logo.png",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/db/f2/0e/ac/c10a1abdd85462da2dd97125648082a5f965fef71cd34a405bcab75b.png",
+    "dest": "images/hero-builder-left.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s2492x1558/fwebp/52/ef/d4/4a/cdcdb6c0cbea027f1401b56e6b1f37d77cc2a90f1b6defe6a78a7bbb.png",
+    "dest": "images/hero-builder.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/f6/4e/c1/5e/5e91a6c512090f839dff6c5dbce56f6394e158ab7fe201bae0b69402.png",
+    "dest": "images/hero-builder-right.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s750x750/fwebp/1c/b6/32/52/11279d1b4af50589b6d2697602f8c6ec769f5abd54e8881431763c86-w:556-h:556-l:136169-t:image/png.png",
+    "dest": "images/hero-orb-1.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s1226x806/fwebp/01/a5/2e/42/781563fcf9f04943c9bc60c03ba95cf04674e44e936140b2962ff4b0.png",
+    "dest": "images/feat-lp-main.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s240x818/fwebp/e7/05/7e/c3/6cfba958cba1df42cc445d5cdbf2ec148d409bcab8976a7b1a9cbf9d.png",
+    "dest": "images/feat-lp-side-right.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s516x432/fwebp/07/fc/48/96/ae2e334f0ab794251fbb4088e88bc080e239ee90afd044d66777b0c0.png",
+    "dest": "images/feat-lp-drag.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s292x784/fwebp/be/09/50/d1/f401b278a238a63449a6710755935a83118692cdc513f0a3aa693335.png",
+    "dest": "images/feat-lp-side-left.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s1428x1173/fwebp/46/f4/f0/6c/282d372d75ed363bafce6590b0c7504095d84055ae7414d9f759039a-w:1560-h:1396-l:272081-t:image/png.png",
+    "dest": "images/benefit-manage.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s509x391/fwebp/bb/fc/20/c9/82dfdd0919cd62b355163ae3a5b5d9df0a54f28cbc98c0c1e52848bf.png",
+    "dest": "images/integration-bg.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s300x300/fwebp/f3/b9/45/f3/82a843dac27460864e13b3bdd5d2025f9896777bdb44d2512cf0e09f.png",
+    "dest": "images/integration-pos.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s300x300/fwebp/2a/cd/ab/a3/41a0ac8206f8322d254bea5ca43a3c7ef5c0319550b2d14f9db7299c.png",
+    "dest": "images/integration-pay.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s812x796/fwebp/d3/08/67/fc/e6ee2dcb4207f945546c8a5286640a6abc9af8773cbc98698c31ee06.png",
+    "dest": "images/security-lock.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s300x300/fwebp/76/e9/7c/23/1493acfe8ecd358d481bffb893d2d1de7f646f37cb6f36652d5f2d19.png",
+    "dest": "images/integration-truck.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s300x300/fwebp/53/27/34/ad/09889fc9173dc0db61009716ffb84c99e8dbfdd6b91f9b231f61f0cf.png",
+    "dest": "images/integration-home.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s1616x1076/fwebp/53/b6/26/f5/e37c4813d95b9fffeeabcf3396ae8e689e0064b63163e25d75f1bb7a.png",
+    "dest": "images/feat-sf-main.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s750x750/fwebp/c1/55/e6/8a/13fc0be538555e8f78f0aaaa7d9961774697a549188fb96fceda1120-w:150-h:150-l:15843-t:image/png.png",
+    "dest": "images/hero-orb-3.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s640x252/fwebp/af/a5/bc/a5/1d4a39ae3e8ff5284101e003a9fc8fbba2d899ab315fd2be39ad14ec-w:640-h:252-l:41853-t:image/png.png",
+    "dest": "images/partner-appstore.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s640x252/fwebp/9b/23/eb/29/bdcfc15592c77e6d850cdd057dee2473ae177934b5845028d8eee2e9.png",
+    "dest": "images/partner-meta-google.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/5e/81/55/ad/e21a31133d561c317f4c6d1b4577fb38eb778a6e498f321b02a05c64.png",
+    "dest": "images/avatar-toan.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/dd/78/02/e6/45860063cfecd2c2d83e2b01236d12dc4184f870d8066da2d8f08681-w:1816-h:1192-l:1072240-t:image/png.png",
+    "dest": "images/theme-2.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/5c/b4/37/4b/f9103db58ef4ea749ff357d8438e02543a36293a3f6a85754097381b-w:1816-h:1192-l:1959290-t:image/png.png",
+    "dest": "images/theme-3.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/26/69/c0/92/620d7be2e78704e17fe85201db0a426b24dda29082a9fbab5e32dccd.png",
+    "dest": "images/avatar-huy.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s750x750/fwebp/6f/31/06/54/e89f30543826181875302f98926309f9204c3595786a6965d2ca7479-w:565-h:565-l:169512-t:image/png.png",
+    "dest": "images/hero-orb-2.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/8f/e5/b0/12/1d12337314f54f9a8f5aefa25dabbe6e1a0aa764bd3773c112b68be2-w:1816-h:2940-l:1948583-t:image/png.png",
+    "dest": "images/theme-1.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/00/45/a1/a8/ae91b0c5b3f3b65c775bd2d7a226b92c2114df40cd9ecaa8ff21db8e.png",
+    "dest": "images/avatar-tuan.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/30/d8/e1/92/6dc7c55c44a84b719add77b8d91338ae82606494f0107bd3c1841d4f.png",
+    "dest": "images/avatar-linh.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/d6/24/d7/89/5e9cb740257daab0d518db7c912564712640bc5d3381da6deed5ab3c.png",
+    "dest": "images/avatar-manh.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/b6/57/86/75/5379b2c7b3082200b03f13d9abdb891c055b208bb01121ccfe8a2637.png",
+    "dest": "images/footer-cta-bg.png",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s700x700/fwebp/91/9d/32/dd/451e39522f6c040bbeb23e014661218850c0103fc710e08018d435cb.png",
+    "dest": "images/avatar-thu.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/1/s3600x3600/fwebp/3b/bc/b4/ed/b5d597acef78210cf04e494be352b4b8e3d5c354e690fec0aad25de4-w:3720-h:1652-l:2688817-t:image/png.png",
+    "dest": "images/theme-4.webp",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/5f/33/78/e5/09e5acbcf52dd6208b3d25acd64ab9f918c0f4c1eaefbdef4903cf27-w:0-h:0-l:127207-t:video/mp4.mp4",
+    "dest": "videos/video-custom-solution.mp4",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/8e/94/31/e4/85ceb1075944ddd1e9cb27d8f7e6babe693480ddaa5fd09bf883ce35-w:0-h:0-l:135542-t:video/mp4.mp4",
+    "dest": "videos/video-bandwidth.mp4",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/9c/90/06/4b/112b01e10ffa826021324eac63104973d54ca9d805dae1b7802f3965-w:0-h:0-l:108715-t:video/mp4.mp4",
+    "dest": "videos/video-safe-custom.mp4",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/49/62/7d/bc/16973b1801cd91e679d82b42ca969fa47ec866bbff15a15751acae66-w:0-h:0-l:97603-t:video/mp4.mp4",
+    "dest": "videos/video-drag-drop.mp4",
+    "ok": true
+  },
+  {
+    "url": "https://content.pancake.vn/web-media/68/bd/75/86/62559c661b1a689a928ceb6e800bac069bfbf42cdb5f6fd93f2bebeb-w:0-h:0-l:2644863-t:video/mp4.mp4",
+    "dest": "videos/video-business.mp4",
+    "ok": true
+  }
+]

@@ -1,0 +1,15 @@
+hdr-hero         99.44%
+hero-bot         99.18%
+solutions-top    99.12%
+solutions-bot    99.01%
+benefits-top     99.70%
+benefits-bot     99.31%
+grow             79.64%
+security         96.27%
+integration      99.31%
+ecosystem        98.72%
+themes           95.27%
+feedback-top     95.94%
+feedback-bot     97.66%
+footer-top       99.48%
+footer-bot       99.52%

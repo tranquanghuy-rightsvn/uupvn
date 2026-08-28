@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uup.vn - Phần mềm trung tâm ngoại ngữ</title>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/home.css">
+<!-- Marks scripting as available before first paint, so the scroll-reveal
+     start states never apply when JS is off (content would stay invisible). -->
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<div id="app">
+
+<header class="site-header" id="site-header">
+  <div class="container-custom">
+    <div class="header-inner">
+      <a href="index.html" class="header-logo" aria-label="Uup.vn - trang chủ">
+        <img src="images/logo-uup.svg" alt="Uup.vn" width="141" height="55">
+      </a>
+
+      <nav class="header-menu">
+        <a href="index.html"><span>Trang chủ</span></a>
+        <a href="#san-pham"><span>Sản phẩm</span></a>
+        <a href="#goi-dich-vu"><span>Bảng giá</span></a>
+        <a href="#faq"><span>Hỗ trợ</span></a>
+        <a href="#"><span>Về UUP</span></a>
+      </nav>
+
+      <div class="header-action">
+        <button class="lang-btn" type="button">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="20" height="20" fill="currentColor"><g><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm88,104a87.61,87.61,0,0,1-3.33,24H174.16a157.44,157.44,0,0,0,0-48h38.51A87.61,87.61,0,0,1,216,128ZM102,168H154a115.11,115.11,0,0,1-26,45A115.27,115.27,0,0,1,102,168Zm-3.9-16a140.84,140.84,0,0,1,0-48h59.88a140.84,140.84,0,0,1,0,48ZM40,128a87.61,87.61,0,0,1,3.33-24H81.84a157.44,157.44,0,0,0,0,48H43.33A87.61,87.61,0,0,1,40,128ZM154,88H102a115.11,115.11,0,0,1,26-45A115.27,115.27,0,0,1,154,88Zm52.33,0H170.71a135.28,135.28,0,0,0-22.3-45.6A88.29,88.29,0,0,1,206.37,88ZM107.59,42.4A135.28,135.28,0,0,0,85.29,88H49.63A88.29,88.29,0,0,1,107.59,42.4ZM49.63,168H85.29a135.28,135.28,0,0,0,22.3,45.6A88.29,88.29,0,0,1,49.63,168Zm98.78,45.6a135.28,135.28,0,0,0,22.3-45.6h35.66A88.29,88.29,0,0,1,148.41,213.6Z"></path></g></svg>
+          <span>vi</span>
+        </button>
+        <div class="header-cta">
+          <a class="btn btn-primary" href="#tu-van">Đăng ký tư vấn</a>
+        </div>
+      </div>
+
+      <button class="header-burger" id="burger" type="button" aria-label="Mở menu" aria-expanded="false"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></g></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="drawer-head">
+    <a href="index.html" class="header-logo" aria-label="Uup.vn">
+      <img src="images/logo-uup.svg" alt="Uup.vn" width="141" height="55">
+    </a>
+    <button class="drawer-close" id="drawer-close" type="button" aria-label="Đóng menu">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg>
+    </button>
+  </div>
+  <nav class="drawer-nav">
+        <a href="index.html">Trang chủ</a>
+    <a href="#san-pham">Sản phẩm</a>
+    <a href="#goi-dich-vu">Bảng giá</a>
+    <a href="#faq">Hỗ trợ</a>
+    <a href="#">Về UUP</a>
+  </nav>
+  <div class="drawer-cta">
+    <a class="btn btn-primary" href="#tu-van">Đăng ký tư vấn</a>
+  </div>
+</aside>
+
+<main class="page-main">
+
+
+  <section class="hero" id="hero">
+    <div class="hero-wash"></div>
+    <div class="hero-chip hero-chip-1" aria-hidden="true"><img src="images/icon-pain-1.png" alt="" width="22" height="22"><span>Web riêng của trung tâm</span></div>
+    <div class="hero-chip hero-chip-2" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="#118C3D"><g><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"></path></g></svg><span>Bài kiểm tra IELTS, TOEIC</span></div>
+    <div class="hero-chip hero-chip-3" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 25 24" fill="none"><path d="M23.0563 11.9991C23.0586 12.3067 22.965 12.6074 22.7886 12.8594C22.6122 13.1114 22.3617 13.3022 22.072 13.4054L16.0813 15.5804L13.9063 21.571C13.7998 21.8581 13.6079 22.1056 13.3565 22.2805C13.1052 22.4553 12.8063 22.549 12.5001 22.549C12.1939 22.549 11.895 22.4553 11.6436 22.2805C11.3923 22.1056 11.2004 21.8581 11.0938 21.571L8.91884 15.5804L2.92822 13.4054C2.64115 13.2988 2.39357 13.107 2.21874 12.8556C2.04391 12.6042 1.9502 12.3053 1.9502 11.9991C1.9502 11.6929 2.04391 11.394 2.21874 11.1427C2.39357 10.8913 2.64115 10.6994 2.92822 10.5929L8.91884 8.41787L11.0938 2.42724C11.2004 2.14018 11.3923 1.8926 11.6436 1.71776C11.895 1.54293 12.1939 1.44922 12.5001 1.44922C12.8063 1.44922 13.1052 1.54293 13.3565 1.71776C13.6079 1.8926 13.7998 2.14018 13.9063 2.42724L16.0813 8.41787L22.072 10.5929C22.3617 10.696 22.6122 10.8869 22.7886 11.1389C22.965 11.3909 23.0586 11.6915 23.0563 11.9991Z" fill="url(#paint0_linear_624_11297)" style=""></path><defs><linearGradient id="paint0_linear_624_11297" x1="1.25" y1="1.49902" x2="23.75" y2="11.999" gradientUnits="userSpaceOnUse"><stop stop-color="#97FDD1" style="stop-color:color(display-p3 0.5907 0.9930 0.8195);stop-opacity:1;"></stop><stop offset="1" stop-color="#1CAC60" style="stop-color:color(display-p3 0.1115 0.6745 0.3753);stop-opacity:1;"></stop></linearGradient></defs></svg><span>AI chấm Speaking &amp; Writing</span></div>
+    <div class="hero-chip hero-chip-4" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M132,24A100.11,100.11,0,0,0,32,124v84a16,16,0,0,0,16,16h84a100,100,0,0,0,0-200Zm0,184H48V124a84,84,0,1,1,84,84Zm12-80a12,12,0,1,1-12-12A12,12,0,0,1,144,128Zm-44,0a12,12,0,1,1-12-12A12,12,0,0,1,100,128Zm88,0a12,12,0,1,1-12-12A12,12,0,0,1,188,128Z"></path></g></svg><span>Support từ A đến Z</span></div>
+    <div class="hero-glow" aria-hidden="true">
+      <span class="glow-a"></span>
+      <span class="glow-b"></span>
+    </div>
+
+    <div class="container-custom">
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span>Nền tảng AI LMS cho trung tâm ngoại ngữ</span>
+          <strong>+300 trung tâm</strong>
+        </div>
+
+        <div class="hero-heading">
+          <h1>Web dạy &amp; kiểm tra tiếng Anh</h1>
+          <h1 class="wipe">của riêng trung tâm bạn</h1>
+          <div class="hero-sub">
+            Tạo web kiểm tra, giao bài tập và chấm bài tự động chỉ trong 24h. Trung tâm sở hữu website riêng theo
+            tên miền và thương hiệu của mình, AI chấm Speaking – Writing thay giáo viên, báo cáo học tập cập nhật
+            theo thời gian thực.
+          </div>
+        </div>
+
+        <div class="hero-cta">
+          <a class="btn-dark btn-shine" href="#tu-van"><div>Đăng ký tư vấn</div></a>
+          <a class="btn btn-ghost btn-lg" href="#san-pham">Xem demo sản phẩm</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat"><b>+300</b><span>tổ chức giáo dục</span></div>
+          <div class="hero-stat"><b>+50.000</b><span>học viên đang học</span></div>
+          <div class="hero-stat"><b>+500</b><span>đề IELTS, KET, PET…</span></div>
+          <div class="hero-stat"><b>2-3 ngày</b><span>có web demo</span></div>
+        </div>
+      </div>
+
+      <div class="hero-shot-wrap">
+        <div class="hero-shot">
+          <img src="images/hero-dashboard.png" alt="Website học tập trực tuyến do Uup triển khai" width="1080" height="905">
+
+          <div class="blur-stack left" aria-hidden="true">
+            <div class="blur-card tier-1" style="--time:.2s;--delay:.6s;--ty:-50%"></div>
+            <div class="blur-card tier-2" style="--time:.3s;--delay:.3s;--ty:-50%"></div>
+            <div class="blur-card" style="--time:.3s"></div>
+          </div>
+          <div class="blur-stack right" aria-hidden="true">
+            <div class="blur-card tier-1" style="--time:.2s;--delay:.6s;--ty:-50%"></div>
+            <div class="blur-card tier-2" style="--time:.3s;--delay:.3s;--ty:-50%"></div>
+            <div class="blur-card" style="--time:.3s"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-white section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Khách hàng tin dùng</p>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline">+300 tổ chức giáo dục&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">đang dùng Uup</span>
+        </h2>
+
+        <div class="trust-count" data-reveal-children>
+          <div><b>+300</b><span>trung tâm &amp; tổ chức giáo dục</span></div>
+          <div><b>+50.000</b><span>học viên sử dụng hằng tháng</span></div>
+          <div><b>+2.000</b><span>lượt test đầu vào mỗi tháng</span></div>
+        </div>
+
+        <div class="logo-marquee" data-reveal aria-label="Các trung tâm đang sử dụng Uup">
+          <div class="logo-track">
+            <img src="images/partner-01.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-02.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-03.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-04.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-05.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-06.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-07.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-08.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-09.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-10.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-11.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-12.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-13.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-14.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-15.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-01.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-02.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-03.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-04.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-05.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-06.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-07.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-08.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-09.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-10.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-11.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-12.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-13.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-14.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+            <img src="images/partner-15.png" alt="Trung tâm sử dụng Uup" width="132" height="160" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-soft section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Vấn đề thường gặp</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Trung tâm Anh ngữ đang&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:260%">mắc ở đâu?</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Năm điểm nghẽn khiến trung tâm mất thời gian và khó mở rộng</div>
+
+        <div class="pain-grid" data-reveal-children>
+          <article class="pain-card">
+            <div class="pain-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M227.32,73.37,182.63,28.69a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H92.69A15.86,15.86,0,0,0,104,219.31L227.32,96a16,16,0,0,0,0-22.63ZM192,108.68,147.31,64l24-24L216,84.68ZM48,163.31l88-88L180.69,120l-88,88H48Z"/></svg></div>
+            <h3>Dạy thủ công, không dùng phần mềm</h3>
+            <p>Giáo án, đề kiểm tra và bài tập nằm rải rác trên giấy, Word, Zalo. Mỗi lớp mới lại làm lại từ đầu.</p>
+          </article>
+          <article class="pain-card">
+            <div class="pain-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></svg></div>
+            <h3>Tốn thời gian chấm, chữa bài</h3>
+            <p>Giáo viên mất hàng giờ mỗi tuần để chấm trắc nghiệm, chữa Writing và nghe lại từng bài Speaking.</p>
+          </article>
+          <article class="pain-card">
+            <div class="pain-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M251.76,88.94l-120-64a8,8,0,0,0-7.52,0l-120,64a8,8,0,0,0,0,14.12L32,117.87v48.42a15.91,15.91,0,0,0,4.06,10.65C49.16,191.53,78.51,216,128,216a130,130,0,0,0,48-8.76V240a8,8,0,0,0,16,0V199.51a115.63,115.63,0,0,0,27.94-22.57A15.91,15.91,0,0,0,224,166.29V117.87l27.76-14.81a8,8,0,0,0,0-14.12ZM128,40.57,231,96,128,151.43,25,96ZM208,166.29h0C196.06,179.6,170.05,200,128,200s-68.06-20.4-80-33.71V126.4l76.24,40.66a8,8,0,0,0,7.52,0L208,126.4Z"/></svg></div>
+            <h3>Học viên không có chỗ luyện tập</h3>
+            <p>Ngoài giờ lên lớp, học viên không có công cụ nào để tự luyện đề và ôn từ vựng nên tiến bộ chậm.</p>
+          </article>
+          <article class="pain-card">
+            <div class="pain-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V156.69l50.34-50.35a8,8,0,0,1,11.32,0L128,132.69,180.69,80H168a8,8,0,0,1,0-16h32a8,8,0,0,1,8,8V104a8,8,0,0,1-16,0V91.31l-58.34,58.35a8,8,0,0,1-11.32,0L96,123.31,40,179.31V200H224A8,8,0,0,1,232,208Z"/></svg></div>
+            <h3>Khó kiểm soát kết quả học viên</h3>
+            <p>Không có báo cáo tập trung, trung tâm chỉ biết học viên yếu ở đâu khi đã quá muộn để can thiệp.</p>
+          </article>
+          <article class="pain-card">
+            <div class="pain-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M212,76H172V56a28,28,0,0,0-56,0V76H76A16,16,0,0,0,60,92v40H40a28,28,0,0,0,0,56H60v40a16,16,0,0,0,16,16h40a8,8,0,0,0,8-8V208a12,12,0,0,1,24,0v28a8,8,0,0,0,8,8h56a8,8,0,0,0,8-8V92A16,16,0,0,0,212,76Zm0,152H172V208a28,28,0,0,0-56,0v20H76V180a8,8,0,0,0-8-8H40a12,12,0,0,1,0-24H68a8,8,0,0,0,8-8V92h48a8,8,0,0,0,8-8V56a12,12,0,0,1,24,0V84a8,8,0,0,0,8,8h48Z"/></svg></div>
+            <h3>Quản lý nhiều công cụ rời rạc</h3>
+            <p>Mỗi việc một nền tảng: một chỗ giao bài, một chỗ chấm, một chỗ thu học phí — dữ liệu không nối được với nhau.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="san-pham">
+    <div class="bg-mint section-pad">
+      <div class="container-custom">
+        <div class="eyebrow-row">
+          <svg class="spark-icon" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 25 24" fill="none"><path d="M23.0563 11.9991C23.0586 12.3067 22.965 12.6074 22.7886 12.8594C22.6122 13.1114 22.3617 13.3022 22.072 13.4054L16.0813 15.5804L13.9063 21.571C13.7998 21.8581 13.6079 22.1056 13.3565 22.2805C13.1052 22.4553 12.8063 22.549 12.5001 22.549C12.1939 22.549 11.895 22.4553 11.6436 22.2805C11.3923 22.1056 11.2004 21.8581 11.0938 21.571L8.91884 15.5804L2.92822 13.4054C2.64115 13.2988 2.39357 13.107 2.21874 12.8556C2.04391 12.6042 1.9502 12.3053 1.9502 11.9991C1.9502 11.6929 2.04391 11.394 2.21874 11.1427C2.39357 10.8913 2.64115 10.6994 2.92822 10.5929L8.91884 8.41787L11.0938 2.42724C11.2004 2.14018 11.3923 1.8926 11.6436 1.71776C11.895 1.54293 12.1939 1.44922 12.5001 1.44922C12.8063 1.44922 13.1052 1.54293 13.3565 1.71776C13.6079 1.8926 13.7998 2.14018 13.9063 2.42724L16.0813 8.41787L22.072 10.5929C22.3617 10.696 22.6122 10.8869 22.7886 11.1389C22.965 11.3909 23.0586 11.6915 23.0563 11.9991Z" fill="url(#paint0_linear_624_11297)" style=""></path><defs><linearGradient id="paint0_linear_624_11297" x1="1.25" y1="1.49902" x2="23.75" y2="11.999" gradientUnits="userSpaceOnUse"><stop stop-color="#97FDD1" style="stop-color:color(display-p3 0.5907 0.9930 0.8195);stop-opacity:1;"></stop><stop offset="1" stop-color="#1CAC60" style="stop-color:color(display-p3 0.1115 0.6745 0.3753);stop-opacity:1;"></stop></linearGradient></defs></svg>
+          <p class="eyebrow">Giải pháp của Uup</p>
+        </div>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline">Một hệ thống&nbsp;</span>
+          <span class="headline grad-text" style="--g-angle:91deg;--g-from:-45.66%;--g-to-color:var(--grad-teal);--g-to:78.15%">thay cho sáu công cụ</span>
+        </h2>
+
+        <div class="solution-row">
+          <div class="solution-art" data-reveal>
+            <img src="images/solution-diagram.png" alt="Hệ thống LMS của Uup trên máy tính" width="940" height="646" loading="lazy">
+          </div>
+          <div class="solution-list" data-reveal-children>
+            <article class="solution-item">
+              <span class="tag">AI LMS riêng</span>
+              <h3>Web riêng theo tên miền của bạn</h3>
+              <p>Trung tâm sở hữu website học tập riêng theo tên miền, logo và nhận diện thương hiệu của mình.</p>
+            </article>
+            <article class="solution-item">
+              <span class="tag">AI tạo đề</span>
+              <h3>Kiểm tra &amp; đánh giá</h3>
+              <p>Đề Cambridge, IELTS, TOEIC, THPT; trắc nghiệm chấm tự động; chống gian lận khi thi.</p>
+            </article>
+            <article class="solution-item">
+              <span class="tag">AI chấm bài</span>
+              <h3>Speaking &amp; Writing</h3>
+              <p>AI chấm IELTS Speaking, Writing, chấm phát âm và ngữ pháp, trả kết quả ngay sau khi học viên nộp.</p>
+            </article>
+            <article class="solution-item">
+              <span class="tag">Giao bài tập</span>
+              <h3>Bài tập trên lớp &amp; ở nhà</h3>
+              <p>Giao bài theo lớp hoặc theo link, kèm deadline, nhắc học viên và theo dõi tỷ lệ hoàn thành.</p>
+            </article>
+            <article class="solution-item">
+              <span class="tag">Quản lý lớp học</span>
+              <h3>Bài giảng &amp; điểm danh</h3>
+              <p>Quản lý lớp, tạo bài giảng online, điểm danh, nhận xét học viên và quản lý giáo viên.</p>
+            </article>
+            <article class="solution-item">
+              <span class="tag">Báo cáo học tập</span>
+              <h3>Thống kê 3 cấp độ</h3>
+              <p>Báo cáo theo học viên, theo lớp và toàn trung tâm; phân tích điểm mạnh — điểm yếu theo dạng câu.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-white section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Tính năng nổi bật</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Đủ cho cả&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-200%;--g-to:200%">dạy, học và quản lý</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Sáu tính năng được các trung tâm dùng nhiều nhất</div>
+
+        <div class="feature-grid" data-reveal-children>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/mockup-1.png" alt="Kiểm tra &amp; đánh giá học viên" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Kiểm tra &amp; đánh giá học viên</h3>
+            <p>Test đầu vào, test định kỳ và luyện đề trên cùng một hệ thống. Đề IELTS mô phỏng đúng thi máy, đề tiêu chuẩn Cambridge và Bộ Giáo dục.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/mockup-2.png" alt="Chấm tự động bằng AI" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Chấm tự động bằng AI</h3>
+            <p>Trắc nghiệm chấm tức thì; Speaking và Writing do AI chấm theo band điểm IELTS, giáo viên chỉ cần soát lại và nhận xét.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/mockup-3.png" alt="Giao bài tập &amp; theo dõi tiến độ" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Giao bài tập &amp; theo dõi tiến độ</h3>
+            <p>Giao bài theo lớp, đặt deadline, tự động nhắc học viên và theo dõi tỷ lệ hoàn thành theo từng buổi.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/solution-standard.png" alt="Website riêng cho trung tâm" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Website riêng cho trung tâm</h3>
+            <p>Tên miền, logo và nhận diện thương hiệu của bạn. Dữ liệu độc lập, không dùng chung với trung tâm khác.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/mockup-4.png" alt="Ghi nhớ từ vựng hiệu quả" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Ghi nhớ từ vựng hiệu quả</h3>
+            <p>Flashcard, ôn tập thông minh theo thuật toán lặp lại, game từ vựng và luyện phát âm có chấm điểm.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+          <article class="feature-card">
+            <div class="feature-media">
+              <img src="images/solution-professional.png" alt="Đóng gói &amp; bán khoá học online" width="940" height="788" loading="lazy">
+            </div>
+            <h3>Đóng gói &amp; bán khoá học online</h3>
+            <p>Tạo bộ đề, khoá học rồi bán trực tiếp trên web, tích hợp cổng thanh toán — không giới hạn địa lý.</p>
+            <a class="feature-link" href="#tu-van">Xem chi tiết <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg></a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-soft section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">So sánh</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Uup khác gì&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-200%;--g-to:200%">các cách làm khác?</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Chọn cách làm bạn đang cân nhắc để xem so sánh trực tiếp</div>
+
+        <div class="compare-block" data-reveal>
+          <div class="tabs" role="tablist" aria-label="Nhóm so sánh" id="compare-tabs">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" aria-controls="panel-tu-xay" id="tab-tu-xay">So với tự xây dựng LMS</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-lms-khac" id="tab-lms-khac">So với LMS khác</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" aria-controls="panel-tools-le" id="tab-tools-le">So với dùng tool rời lẻ</button>
+          </div>
+        <div class="tab-panel" id="panel-tu-xay" role="tabpanel" aria-labelledby="tab-tu-xay">
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead><tr><th>Tiêu chí</th><th>Tự xây dựng LMS</th><th>Uup</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Chi phí ban đầu</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>300 triệu – 1 tỷ cho bản đầu tiên</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Từ 4,5 triệu / 3 tháng</span></span></td></tr>
+                <tr><th scope="row">Thời gian có sản phẩm</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>6 – 18 tháng</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>2 – 3 ngày có web demo</span></span></td></tr>
+                <tr><th scope="row">Đội ngũ cần có</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>PM, dev, tester, DevOps</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Không cần đội kỹ thuật</span></span></td></tr>
+                <tr><th scope="row">Kho nội dung sẵn có</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Phải tự số hoá từ đầu</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>+500 đề IELTS, KET, PET, MOVER…</span></span></td></tr>
+                <tr><th scope="row">Cập nhật tính năng</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Tự làm, tự chịu chi phí</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Cập nhật liên tục, đã gồm trong gói</span></span></td></tr>
+                <tr><th scope="row">Rủi ro kỹ thuật</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Phụ thuộc vào người viết code</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Hạ tầng cloud, có backup, có SLA</span></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-panel" id="panel-lms-khac" role="tabpanel" aria-labelledby="tab-lms-khac" hidden>
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead><tr><th>Tiêu chí</th><th>Phần mềm LMS phổ thông</th><th>Uup</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Web riêng theo thương hiệu</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Dùng chung tên miền nhà cung cấp</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Tên miền, logo của trung tâm</span></span></td></tr>
+                <tr><th scope="row">Chuyên biệt cho tiếng Anh</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>LMS đa ngành, không có dạng đề IELTS</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>IELTS, TOEIC, Cambridge, THPT</span></span></td></tr>
+                <tr><th scope="row">AI chấm Speaking / Writing</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Thường không có hoặc mua thêm</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Có sẵn, tính theo lượt chấm</span></span></td></tr>
+                <tr><th scope="row">Test đầu vào cho khách mới</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Tính vào quota học viên</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Quota riêng, tới 2.000 khách/tháng</span></span></td></tr>
+                <tr><th scope="row">Bán khoá học online</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Cần tích hợp bên thứ ba</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Có sẵn cổng thanh toán</span></span></td></tr>
+                <tr><th scope="row">Hỗ trợ triển khai</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Tài liệu tự đọc</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Up đề, đào tạo giáo viên, support 8:00–17:00</span></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="tab-panel" id="panel-tools-le" role="tabpanel" aria-labelledby="tab-tools-le" hidden>
+          <div class="compare-wrap">
+            <table class="compare">
+              <thead><tr><th>Tiêu chí</th><th>Google Form + Zalo + Drive…</th><th>Uup</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Số công cụ phải quản lý</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>4 – 6 công cụ rời rạc</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Một hệ thống duy nhất</span></span></td></tr>
+                <tr><th scope="row">Dữ liệu học viên</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Phân tán, phải tổng hợp tay</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Tập trung, báo cáo tự động</span></span></td></tr>
+                <tr><th scope="row">Chấm nói và viết</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Giáo viên chấm tay 100%</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>AI chấm trước, giáo viên soát lại</span></span></td></tr>
+                <tr><th scope="row">Chống gian lận khi thi</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Gần như không có</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Có cơ chế chống gian lận</span></span></td></tr>
+                <tr><th scope="row">Hình ảnh trước khách hàng</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Link Google Form thiếu chuyên nghiệp</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Web riêng mang thương hiệu</span></span></td></tr>
+                <tr><th scope="row">Khả năng mở rộng</th><td><span class="mark no"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M165.66,101.66,139.31,128l26.35,26.34a8,8,0,0,1-11.32,11.32L128,139.31l-26.34,26.35a8,8,0,0,1-11.32-11.32L116.69,128,90.34,101.66a8,8,0,0,1,11.32-11.32L128,116.69l26.34-26.35a8,8,0,0,1,11.32,11.32ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Càng đông càng rối</span></span></td><td class="win"><span class="mark yes"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M173.66,98.34a8,8,0,0,1,0,11.32l-56,56a8,8,0,0,1-11.32,0l-24-24a8,8,0,0,1,11.32-11.32L112,148.69l50.34-50.35A8,8,0,0,1,173.66,98.34ZM232,128A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128Z"/></svg><span>Thêm lớp, thêm chi nhánh trong vài phút</span></span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-white section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Lợi ích mang lại</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Giá trị cho&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">từng người dùng</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Từ chủ trung tâm, giáo viên đến học viên và phụ huynh</div>
+
+        <div class="benefit-grid" data-reveal-children>
+          <article class="benefit-card">
+            <div class="benefit-num">1</div>
+            <h3>Chủ trung tâm</h3>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Kiểm soát toàn bộ hoạt động đào tạo trên một dashboard.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Tăng chất lượng đào tạo nhờ dữ liệu học tập minh bạch.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Mở rộng quy mô, thêm chi nhánh mà không tăng đội ngũ vận hành.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Sở hữu web riêng, xây dựng thương hiệu dài hạn.</span></li>
+            </ul>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-num">2</div>
+            <h3>Giáo viên</h3>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Tiết kiệm hàng giờ mỗi tuần nhờ chấm bài tự động.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Giảm việc thủ công: giao bài, nhắc deadline, tổng hợp điểm.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Có sẵn kho đề và học liệu, không phải soạn lại từ đầu.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Nhận xét, sửa điểm và theo dõi từng học viên ngay trên lớp.</span></li>
+            </ul>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-num">3</div>
+            <h3>Học viên</h3>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Học và luyện đề mọi lúc, trên máy tính hoặc điện thoại.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>AI hỗ trợ luyện Speaking, Writing và phát âm.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Flashcard, game từ vựng giúp ghi nhớ lâu hơn.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Theo dõi tiến bộ của chính mình qua từng bài.</span></li>
+            </ul>
+          </article>
+          <article class="benefit-card">
+            <div class="benefit-num">4</div>
+            <h3>Phụ huynh</h3>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Theo dõi tình hình học tập của con theo thời gian thực.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Nhận báo cáo định kỳ và nhận xét của giáo viên.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Biết con còn yếu ở kỹ năng nào để phối hợp cùng trung tâm.</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Minh bạch về số buổi học và bài tập đã hoàn thành.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-ice section-pad tech-section">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Công nghệ &amp; bảo mật</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Dữ liệu trung tâm&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:260%">an toàn và độc lập</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Hạ tầng cloud, phân quyền rõ ràng, sao lưu định kỳ</div>
+
+        <div class="tech-grid" data-reveal-children>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M200,48H136V16a8,8,0,0,0-16,0V48H56A32,32,0,0,0,24,80V192a32,32,0,0,0,32,32H200a32,32,0,0,0,32-32V80A32,32,0,0,0,200,48Zm16,144a16,16,0,0,1-16,16H56a16,16,0,0,1-16-16V80A16,16,0,0,1,56,64H200a16,16,0,0,1,16,16Zm-52-56H92a28,28,0,0,0,0,56h72a28,28,0,0,0,0-56Zm-24,16v24H116V152ZM80,164a12,12,0,0,1,12-12h8v24H92A12,12,0,0,1,80,164Zm84,12h-8V152h8a12,12,0,0,1,0,24ZM72,108a12,12,0,1,1,12,12A12,12,0,0,1,72,108Zm88,0a12,12,0,1,1,12,12A12,12,0,0,1,160,108Z"/></svg></div>
+            <div>
+              <h3>AI hỗ trợ học tập</h3>
+              <p>AI tạo đề, chấm IELTS Speaking &amp; Writing, chấm phát âm và luyện nói Live Talk.</p>
+            </div>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M160,40A88.09,88.09,0,0,0,81.29,88.68,64,64,0,1,0,72,216h88a88,88,0,0,0,0-176Zm0,160H72a48,48,0,0,1,0-96c1.1,0,2.2,0,3.29.11A88,88,0,0,0,72,128a8,8,0,0,0,16,0,72,72,0,1,1,72,72Z"/></svg></div>
+            <div>
+              <h3>Cloud Infrastructure</h3>
+              <p>Hạ tầng đặt trên nền tảng cloud lớn, tự động mở rộng theo lượng truy cập.</p>
+            </div>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a96,96,0,0,1-96,96,95.83,95.83,0,0,1-64.34-24.71,8,8,0,1,1,10.68-11.9A80,80,0,1,0,72.24,72.24a83.4,83.4,0,0,0-6.62,7.6L79.9,88.29A8,8,0,0,1,76,103.4L37.53,110A8,8,0,0,1,28.2,102L32,63.2a8,8,0,0,1,14.87-3.31l5.4,9.35A96,96,0,0,1,224,128Zm-96-40a8,8,0,0,0-8,8v32a8,8,0,0,0,3.51,6.62l24,16a8,8,0,0,0,8.88-13.24L136,123.72V96A8,8,0,0,0,128,88Z"/></svg></div>
+            <div>
+              <h3>Backup dữ liệu</h3>
+              <p>Sao lưu định kỳ, khôi phục được theo mốc thời gian khi có sự cố.</p>
+            </div>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"/></svg></div>
+            <div>
+              <h3>Phân quyền người dùng</h3>
+              <p>Vai trò riêng cho Admin, giáo viên, trợ giảng, học viên và phụ huynh.</p>
+            </div>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M208,80H176V56a48,48,0,0,0-96,0V80H48A16,16,0,0,0,32,96V208a16,16,0,0,0,16,16H208a16,16,0,0,0,16-16V96A16,16,0,0,0,208,80ZM96,56a32,32,0,0,1,64,0V80H96ZM208,208H48V96H208V208Zm-68-56a12,12,0,1,1-12-12A12,12,0,0,1,140,152Z"/></svg></div>
+            <div>
+              <h3>Bảo mật thông tin</h3>
+              <p>Áp dụng tiêu chuẩn bảo mật quốc tế. Uup cam kết không sử dụng dữ liệu của bạn khi chưa được đồng ý.</p>
+            </div>
+          </article>
+          <article class="tech-card">
+            <div class="tech-icon"><svg viewBox="0 0 256 256" fill="currentColor"><path d="M232,208a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V48a8,8,0,0,1,16,0V147.4l50.35-50.34a8,8,0,0,1,11.31,0L128,124.69,180.69,72H160a8,8,0,0,1,0-16h40a8,8,0,0,1,8,8V104a8,8,0,0,1-16,0V83.31l-58.34,58.35a8,8,0,0,1-11.31,0L96,114.63l-56,56V200H224A8,8,0,0,1,232,208Z"/></svg></div>
+            <div>
+              <h3>Khả năng mở rộng</h3>
+              <p>Thêm học viên, dung lượng lưu trữ hoặc tính năng AI theo nhu cầu từng giai đoạn.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="tech-logos" data-reveal>
+          <div class="tech-logos-label">Xây dựng trên hạ tầng và công nghệ của</div>
+          <img src="images/tech-aws.png" alt="Amazon Web Services" loading="lazy">
+          <img src="images/tech-gcloud.png" alt="Google Cloud" loading="lazy">
+          <img src="images/tech-openai.jpg" alt="OpenAI" loading="lazy">
+          <img src="images/tech-cloudflare.jpg" alt="Cloudflare" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-white section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Khách hàng thành công</p>
+        <h2 class="headline-row" style="--hl-mb:20px">
+          <span class="headline">Các trung tâm&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-100%;--g-to:250%">đã đi cùng Uup</span>
+        </h2>
+
+        <div class="case-grid" data-reveal-children>
+          <article class="case-card">
+            <img src="images/project-1.jpg" alt="Trung tâm Anh ngữ IELTS Masters" width="940" height="600" loading="lazy">
+            <div class="case-body">
+              <h3>Trung tâm Anh ngữ IELTS Masters</h3>
+              <p>Uup triển khai website học tập trực tuyến cho IELTS Masters — trung tâm đào tạo IELTS đã giúp hàng ngàn học viên chinh phục mục tiêu tiếng Anh.</p>
+              <div class="case-metrics">
+                <div><b>3 ngày</b><span>có web demo</span></div>
+                <div><b>100%</b><span>trắc nghiệm chấm tự động</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card">
+            <img src="images/project-2.jpg" alt="Trung tâm Anh ngữ ANU Language" width="940" height="600" loading="lazy">
+            <div class="case-body">
+              <h3>Trung tâm Anh ngữ ANU Language</h3>
+              <p>ANU Language ra mắt website học tập trên nền tảng Uup, trở thành “trợ lý công nghệ” cho việc quản lý học viên và giảng dạy.</p>
+              <div class="case-metrics">
+                <div><b>+500</b><span>đề có sẵn</span></div>
+                <div><b>50GB</b><span>lưu trữ học liệu</span></div>
+              </div>
+            </div>
+          </article>
+          <article class="case-card">
+            <img src="images/project-3.jpg" alt="Trung tâm Ms.Phương Cambridge" width="940" height="600" loading="lazy">
+            <div class="case-body">
+              <h3>Trung tâm Ms.Phương Cambridge</h3>
+              <p>Uup đồng hành cùng Ms.Phương Cambridge xây dựng hệ thống website học tập trực tuyến, tối ưu giảng dạy và trải nghiệm của học viên.</p>
+              <div class="case-metrics">
+                <div><b>2 buổi</b><span>đào tạo giáo viên</span></div>
+                <div><b>24/7</b><span>học viên tự luyện</span></div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="fb-mosaic" data-reveal-children>
+          <div class="fb-card fb-0">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Phần mềm của em giải quyết phần lớn thứ chị cần. Còn ít cái nữa chị tin là em sẽ làm được như chị mong muốn.”</div>
+              <div class="fb-who">
+                <img src="images/avatar-nga.png" alt="Chị Nga" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Chị Nga</div>
+                  <div class="fb-store">Trung tâm Uni English</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fb-card fb-1">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Giao diện đơn giản nhưng đẹp. Cả giáo viên và học viên bên anh đều rất thích.”</div>
+              <div class="fb-who">
+                <img src="images/avatar-hoa.jpg" alt="Anh Hòa" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Hòa</div>
+                  <div class="fb-store">Trung tâm tiếng Anh Global</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fb-card fb-2">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Chị đánh giá dịch vụ hỗ trợ bên em rất tốt, bạn support bên em hướng dẫn chị rất tận tình, cám ơn các em nhé!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-lan.jpg" alt="Chị Lan" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Chị Lan</div>
+                  <div class="fb-store">Trung tâm tiếng Anh Mrs Lan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fb-card fb-3">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Tôi được các bạn tại Uup tư vấn rất nhiệt tình và hài lòng với chất lượng dịch vụ. Chi phí mà Uup đưa ra cũng rất hợp lý với tôi. Chúc các bạn sẽ phát triển mạnh trong thời gian tới!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-vien.png" alt="Anh Bùi Phú Viện" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Bùi Phú Viện</div>
+                  <div class="fb-store">Xây dựng app Viện Âm Nhạc</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="fb-card fb-4">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Các bạn tại Uup rất nhiệt tình hỗ trợ, không chỉ trong giai đoạn triển khai mà kể cả giai đoạn sau khi bàn giao dự án. Các bạn lập trình tại đây có năng lực, có khả năng triển khai những yêu cầu khó mà chúng tôi đưa ra. Chúc công ty ngày càng phát triển!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-thach.png" alt="Anh Thạch" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Thạch</div>
+                  <div class="fb-store">Quản lý tại trường T78</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="fb-carousel" id="fb-carousel">
+          <div class="fb-viewport">
+            <div class="fb-track" id="fb-track">
+            <div class="fb-slide">
+              <div class="fb-card">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Phần mềm của em giải quyết phần lớn thứ chị cần. Còn ít cái nữa chị tin là em sẽ làm được như chị mong muốn.”</div>
+              <div class="fb-who">
+                <img src="images/avatar-nga.png" alt="Chị Nga" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Chị Nga</div>
+                  <div class="fb-store">Trung tâm Uni English</div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+            <div class="fb-slide">
+              <div class="fb-card">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Giao diện đơn giản nhưng đẹp. Cả giáo viên và học viên bên anh đều rất thích.”</div>
+              <div class="fb-who">
+                <img src="images/avatar-hoa.jpg" alt="Anh Hòa" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Hòa</div>
+                  <div class="fb-store">Trung tâm tiếng Anh Global</div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+            <div class="fb-slide">
+              <div class="fb-card">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Chị đánh giá dịch vụ hỗ trợ bên em rất tốt, bạn support bên em hướng dẫn chị rất tận tình, cám ơn các em nhé!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-lan.jpg" alt="Chị Lan" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Chị Lan</div>
+                  <div class="fb-store">Trung tâm tiếng Anh Mrs Lan</div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+            <div class="fb-slide">
+              <div class="fb-card">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Tôi được các bạn tại Uup tư vấn rất nhiệt tình và hài lòng với chất lượng dịch vụ. Chi phí mà Uup đưa ra cũng rất hợp lý với tôi. Chúc các bạn sẽ phát triển mạnh trong thời gian tới!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-vien.png" alt="Anh Bùi Phú Viện" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Bùi Phú Viện</div>
+                  <div class="fb-store">Xây dựng app Viện Âm Nhạc</div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+            <div class="fb-slide">
+              <div class="fb-card">
+            <div class="fb-card-inner">
+              <div class="fb-quote">“Các bạn tại Uup rất nhiệt tình hỗ trợ, không chỉ trong giai đoạn triển khai mà kể cả giai đoạn sau khi bàn giao dự án. Các bạn lập trình tại đây có năng lực, có khả năng triển khai những yêu cầu khó mà chúng tôi đưa ra. Chúc công ty ngày càng phát triển!”</div>
+              <div class="fb-who">
+                <img src="images/avatar-thach.png" alt="Anh Thạch" width="48" height="48" loading="lazy">
+                <div>
+                  <div class="fb-name">Anh Thạch</div>
+                  <div class="fb-store">Quản lý tại trường T78</div>
+                </div>
+              </div>
+            </div>
+          </div>
+            </div>
+            </div>
+          </div>
+          <div class="fb-dots" id="fb-dots"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="goi-dich-vu">
+    <div class="bg-soft section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Gói dịch vụ</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Ba gói cho&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-200%;--g-to:200%">ba giai đoạn phát triển</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Xem chi tiết từng tính năng ở trang Bảng giá</div>
+
+        <div class="plan-grid" data-reveal-children>
+          <article class="plan-card">
+            <h3>Standard</h3>
+            <div class="plan-for">Trung tâm nhỏ, mới bắt đầu chuyển đổi số.</div>
+            <div class="plan-price">4.500.000đ<small>/ 3 tháng · 13.500.000đ / 12 tháng</small></div>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>200 học viên / tháng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>300 khách test đầu vào / tháng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>30 tài khoản Admin – Giáo viên – Trợ giảng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Kho +500 đề, 20GB lưu trữ</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Up đề tới 1.000 câu hỏi, 2 buổi hướng dẫn</span></li>
+            </ul>
+            <a class="btn btn-ghost" href="#tu-van">Xem bảng giá</a>
+          </article>
+          <article class="plan-card is-featured">
+            <span class="plan-flag">Phổ biến nhất</span>
+            <h3>Professional</h3>
+            <div class="plan-for">Trung tâm đang tăng trưởng, nhiều lớp và nhiều chi nhánh.</div>
+            <div class="plan-price">12.000.000đ<small>/ 3 tháng · 35.000.000đ / 12 tháng</small></div>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>500 học viên / tháng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>2.000 khách test đầu vào / tháng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>100 tài khoản Admin – Giáo viên – Trợ giảng</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Kho +500 đề, 50GB lưu trữ</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Up đề tới 3.000 câu hỏi, 2 buổi hướng dẫn</span></li>
+            </ul>
+            <a class="btn btn-primary" href="#tu-van">Xem bảng giá</a>
+          </article>
+          <article class="plan-card">
+            <h3>Enterprise</h3>
+            <div class="plan-for">Hệ thống lớn, cần tính năng và quy trình riêng.</div>
+            <div class="plan-price">Liên hệ<small>báo giá theo yêu cầu</small></div>
+            <ul>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Không giới hạn học viên và tài khoản</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Tính năng phát triển riêng theo yêu cầu</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Web + app cho iOS và Android</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Tích hợp CRM, hệ thống nội bộ sẵn có</span></li>
+              <li><img src="images/icon-check.png" alt="" width="17" height="17"><span>Đội ngũ hỗ trợ riêng, SLA cam kết</span></li>
+            </ul>
+            <a class="btn btn-ghost" href="#tu-van">Xem bảng giá</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="bg-sky section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Quy trình triển khai</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Từ đăng ký đến&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">web chạy thật</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Năm bước, trung tâm không cần đội kỹ thuật</div>
+
+        <div class="steps" data-reveal-children>
+          <article class="step">
+            <b>1</b>
+            <h3>Đăng ký tư vấn</h3>
+            <p>Để lại thông tin, Uup liên hệ trong vòng 24 giờ để tìm hiểu nhu cầu của trung tâm.</p>
+          </article>
+          <article class="step">
+            <b>2</b>
+            <h3>Demo sản phẩm</h3>
+            <p>Dùng thử tài khoản demo, xem đúng luồng test — giao bài — chấm — báo cáo.</p>
+          </article>
+          <article class="step">
+            <b>3</b>
+            <h3>Khởi tạo hệ thống</h3>
+            <p>Uup dựng web theo tên miền, logo của bạn. Có web demo trong 2 – 3 ngày.</p>
+          </article>
+          <article class="step">
+            <b>4</b>
+            <h3>Đào tạo giáo viên</h3>
+            <p>2 buổi hướng dẫn sử dụng cho Admin và giáo viên, kèm tài liệu và up đề ban đầu.</p>
+          </article>
+          <article class="step">
+            <b>5</b>
+            <h3>Đồng hành &amp; hỗ trợ</h3>
+            <p>Support 8:00 – 17:00 (T2 – T6), cập nhật tính năng mới liên tục.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tu-van">
+    <div class="bg-white section-pad">
+      <div class="container-custom">
+        <div class="form-row" data-reveal-children>
+          <div class="form-aside">
+            <p class="eyebrow">Đăng ký tư vấn</p>
+            <h2 class="headline-row is-left" style="--hl-mb:10.5px">
+              <span class="headline">Nhận demo&nbsp;</span>
+              <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">miễn phí</span>
+            </h2>
+            <p>Để lại thông tin, Uup liên hệ trong vòng 24 giờ, dựng web demo theo thương hiệu của trung tâm bạn
+              trong 2 – 3 ngày. Không mất phí, không ràng buộc.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <img src="images/icon-phone.svg" alt="" width="22" height="22">
+                <div>
+                  <div class="contact-label">Hotline</div>
+                  <a class="contact-value" href="tel:0986212354">0986 212 354</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <img src="images/icon-mail.svg" alt="" width="22" height="22">
+                <div>
+                  <div class="contact-label">Email</div>
+                  <a class="contact-value" href="mailto:uup.vn.mkt@gmail.com">uup.vn.mkt@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-item">
+                <img src="images/icon-location.svg" alt="" width="22" height="22">
+                <div>
+                  <div class="contact-label">Văn phòng</div>
+                  <div class="contact-value">Tầng 5, số 1, ngõ 329, đường Cầu Giấy, Hà Nội, Việt Nam</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="consult-form" id="consult-form" novalidate>
+            <div class="field-grid">
+              <div class="field">
+                <label for="f-name">Họ tên <span class="req">*</span></label>
+                <input id="f-name" name="name" type="text" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="field">
+                <label for="f-center">Trung tâm <span class="req">*</span></label>
+                <input id="f-center" name="center" type="text" placeholder="Trung tâm Anh ngữ ABC" required>
+              </div>
+              <div class="field">
+                <label for="f-phone">Số điện thoại <span class="req">*</span></label>
+                <input id="f-phone" name="phone" type="tel" inputmode="tel" pattern="[0-9+\s.()-]{9,}" placeholder="0986 212 354" required>
+              </div>
+              <div class="field">
+                <label for="f-email">Email</label>
+                <input id="f-email" name="email" type="email" placeholder="ten@trungtam.vn">
+              </div>
+              <div class="field">
+                <label for="f-scale">Quy mô học viên</label>
+                <select id="f-scale" name="scale">
+              <option>Dưới 100 học viên</option>
+              <option>100 – 300 học viên</option>
+              <option>300 – 500 học viên</option>
+              <option>500 – 1.000 học viên</option>
+              <option>Trên 1.000 học viên</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-program">Chương trình dạy</label>
+                <select id="f-program" name="program">
+              <option>IELTS</option>
+              <option>TOEIC</option>
+              <option>Cambridge (KET, PET, FCE…)</option>
+              <option>Tiếng Anh THPT / Bộ Giáo dục</option>
+              <option>Tiếng Anh trẻ em</option>
+              <option>Tiếng Anh giao tiếp</option>
+              <option>Ngoại ngữ khác</option>
+                </select>
+              </div>
+              <div class="field is-wide">
+                <button class="btn btn-primary btn-lg" type="submit" style="width:100%">Đăng ký nhận demo miễn phí</button>
+              </div>
+            </div>
+            <p class="form-note">Bằng việc gửi thông tin, bạn đồng ý để Uup liên hệ tư vấn. Uup không chia sẻ
+              thông tin của bạn cho bên thứ ba.</p>
+            <p class="form-status" id="form-status" role="status" hidden></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="bg-soft section-pad">
+      <div class="container-custom">
+        <p class="eyebrow" style="text-align:center">Câu hỏi thường gặp</p>
+        <h2 class="headline-row" style="--hl-mb:10.5px">
+          <span class="headline">Giải đáp&nbsp;</span>
+          <span class="headline grad-text" style="--g-from:-150%;--g-to:200%">trước khi bắt đầu</span>
+        </h2>
+        <div class="subhead" style="text-align:center">Cần cụ thể hơn, hãy để lại thông tin để nhận tư vấn</div>
+
+        <div class="faq" id="faq-list" data-reveal-children>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-0" id="faq-q-0">
+              <span>Thời gian để hoàn thành website kiểm tra là bao lâu?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-0" role="region" aria-labelledby="faq-q-0">
+              <div><p>Thời gian từ khi ký hợp đồng đến khi có website demo là 2 – 3 ngày.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-1" id="faq-q-1">
+              <span>Uup có làm app cho phần mềm kiểm tra online không?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-1" role="region" aria-labelledby="faq-q-1">
+              <div><p>Uup có làm app. Chi phí xây dựng app phát sinh thêm so với web, dao động từ 20 triệu đến 50 triệu. Thời gian triển khai từ 6 đến 8 tuần.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-2" id="faq-q-2">
+              <span>Dữ liệu của trung tâm có được bảo vệ an toàn không?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-2" role="region" aria-labelledby="faq-q-2">
+              <div><p>Uup sử dụng những tiêu chuẩn bảo mật trên thế giới để bảo vệ dữ liệu của bạn. Ngoài ra chúng tôi cam kết không tự ý sử dụng dữ liệu của bạn nếu chưa có sự đồng ý.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-3" id="faq-q-3">
+              <span>Uup có xây dựng các phần mềm khác phục vụ cho trung tâm không?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-3" role="region" aria-labelledby="faq-q-3">
+              <div><p>Ngoài phần mềm kiểm tra online, Uup có xây dựng các phần mềm khác như web/app học online, CRM dành cho trung tâm… và các phần mềm theo yêu cầu.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-4" id="faq-q-4">
+              <span>Uup có xây dựng phần mềm riêng theo yêu cầu không?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-4" role="region" aria-labelledby="faq-q-4">
+              <div><p>Có. Uup nhận xây dựng phần mềm riêng theo yêu cầu của từng trung tâm.</p></div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a-5" id="faq-q-5">
+              <span>Có hỗ trợ chuyển dữ liệu và đào tạo giáo viên không?</span>
+              <span class="faq-sign" aria-hidden="true"></span>
+            </button>
+            <div class="faq-a" id="faq-a-5" role="region" aria-labelledby="faq-q-5">
+              <div><p>Có. Gói dịch vụ đã bao gồm việc up đề ban đầu (1.000 – 3.000 câu hỏi tuỳ gói) và 2 buổi hướng dẫn sử dụng cho Admin cùng giáo viên.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <section>
+    <div class="footer-cta">
+      <div class="container-dashboard">
+        <div class="footer-cta-inner">
+          <div class="footer-disc">
+            <div class="footer-title">Sẵn sàng số hoá trung tâm</div>
+            <div class="footer-desc">Để lại thông tin, Uup dựng web demo theo thương hiệu của bạn trong 2 – 3 ngày.</div>
+            <div class="footer-actions">
+              <a class="contact-btn" href="tel:0986212354">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M132,24A100.11,100.11,0,0,0,32,124v84a16,16,0,0,0,16,16h84a100,100,0,0,0,0-200Zm0,184H48V124a84,84,0,1,1,84,84Zm12-80a12,12,0,1,1-12-12A12,12,0,0,1,144,128Zm-44,0a12,12,0,1,1-12-12A12,12,0,0,1,100,128Zm88,0a12,12,0,1,1-12-12A12,12,0,0,1,188,128Z"></path></g></svg>
+                <span>0986 212 354</span>
+              </a>
+              <a class="trial-btn" href="#tu-van">
+                <div>
+                  <span>Đăng ký tư vấn</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1em" height="1em" fill="currentColor"><g><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></g></svg>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="footer-main">
+      <div class="container-dashboard">
+        <div class="footer-cols">
+          <div>
+            <a href="index.html" class="footer-brand" aria-label="Uup.vn">
+              <img src="images/logo-uup-light.svg" alt="Uup.vn" width="141" height="55">
+            </a>
+            <p class="footer-tagline">Uup cung cấp giải pháp chuyển đổi số cho các trung tâm tiếng Anh và tổ chức
+              giáo dục, giúp gia tăng chất lượng đào tạo và giảm thời gian, chi phí dạy học, quản lý đào tạo.</p>
+            <div class="footer-contacts">
+              <div class="footer-contact">
+                <img src="images/icon-location.svg" alt="" width="24" height="24">
+                <div>
+                  <div class="footer-contact-label">Địa chỉ</div>
+                  <div class="footer-contact-value">Tầng 5, số 1, ngõ 329, đường Cầu Giấy, Hà Nội, Việt Nam</div>
+                </div>
+              </div>
+              <div class="footer-contact">
+                <img src="images/icon-mail.svg" alt="" width="24" height="24">
+                <div>
+                  <div class="footer-contact-label">Email</div>
+                  <div class="footer-contact-value"><a href="mailto:uup.vn.mkt@gmail.com">uup.vn.mkt@gmail.com</a></div>
+                </div>
+              </div>
+              <div class="footer-contact">
+                <img src="images/icon-phone.svg" alt="" width="24" height="24">
+                <div>
+                  <div class="footer-contact-label">Hotline</div>
+                  <div class="footer-contact-value"><a href="tel:0986212354">0986 212 354</a></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-links">
+            <div>
+              <h3>Sản phẩm</h3>
+              <ul>
+                <li><a href="#san-pham">Kiểm tra &amp; đánh giá</a></li>
+                <li><a href="#san-pham">Chấm bài bằng AI</a></li>
+                <li><a href="#san-pham">Giao bài tập</a></li>
+                <li><a href="#san-pham">Báo cáo học tập</a></li>
+                <li><a href="#san-pham">Bán khoá học online</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Công ty</h3>
+              <ul>
+                <li><a href="#">Tuyển dụng</a></li>
+                <li><a href="#">Hợp tác</a></li>
+                <li><a href="#">Tài liệu / tài nguyên</a></li>
+                <li><a href="#">Các dự án</a></li>
+                <li><a href="#">Về UUP</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Hỗ trợ</h3>
+              <ul>
+                <li><a href="#faq">Câu hỏi thường gặp</a></li>
+                <li><a href="#">Hướng dẫn sử dụng</a></li>
+                <li><a href="#tu-van">Đăng ký tư vấn</a></li>
+                <li><a href="#tu-van">Liên hệ</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-rule"></div>
+
+        <div class="footer-bottom">
+          <div class="footer-copy">© 2026 Uup.vn. All Rights Reserved.</div>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" width="24" height="24"></a>
+            <a href="#" aria-label="YouTube"><img src="images/icon-youtube.svg" alt="" width="24" height="24"></a>
+            <a href="#" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="" width="24" height="24"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</footer>
+
+<button class="to-top" id="to-top" type="button" aria-label="Lên đầu trang"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 20.25V3.75M12 3.75L5.25 10.5M12 3.75L18.75 10.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/slide.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

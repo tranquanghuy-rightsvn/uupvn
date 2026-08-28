@@ -1,0 +1,49 @@
+@keyframes shine { to{left:125%} }
+@keyframes shine { to{background-position:-200% center} }
+@keyframes shine-anim { 0%{left:-100%;transition-property:left}28.5714285714%,to{left:100%;transition-property:left} }
+@keyframes beam-move { 0%{transform:translate(-100%);opacity:0}80%{opacity:1}to{transform:translate(100%);opacity:.5} }
+@keyframes beam-move-up { 0%{transform:translateY(100%);opacity:0}80%{opacity:1}to{transform:translateY(-100%);opacity:.5} }
+@keyframes beam-move-reverse { 0%{transform:translate(100%);opacity:0}80%{opacity:1}to{transform:translate(-100%);opacity:.5} }
+@keyframes beam-move-down { 0%{transform:translateY(-100%);opacity:0}80%{opacity:1}to{transform:translateY(100%);opacity:.5} }
+.home-page-feedback .home-page-feedback-list { grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(10,1fr);gap:24px }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-item-inner { --color: var(--color-content-neutral-primary, #474747);border-radius:16px;border:1px solid rgba(255,255,255,.37);background:rgba(255,255,255,.46);-webkit-backdrop-filter:blur(15px);backdrop-filter:blur(15px);cursor:pointer;color:var(--color);display:flex;flex-direction:column;justify-content:space-between;gap:12px;height:100%;padding:24px;transition:all .2s linear }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-item-inner:hover { border:1px solid rgba(0,145,97,.37);background:rgb(0,145,97);--color: #f6f6f6 }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-description { font-family:Helvetica Neue;font-size:16px;font-style:normal;font-weight:400;line-height:26px }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-info { display:flex;gap:8px;align-items:center }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-info .home-page-feedback-name { font-family:Helvetica Neue;font-size:16px;font-style:normal;font-weight:500;line-height:26px }
+.home-page-feedback .home-page-feedback-item .home-page-feedback-info .home-page-feedback-store { font-family:Helvetica Neue;font-size:14px;font-style:normal;font-weight:400;line-height:24px }
+.home-page-feedback .home-page-feedback-item-0 { grid-column:span 4;grid-row:1/6 }
+.home-page-feedback .home-page-feedback-item-1 { grid-column:span 4;grid-row:1/5 }
+.home-page-feedback .home-page-feedback-item-2 { grid-column:span 4;grid-row:1/4 }
+.home-page-feedback .home-page-feedback-item-3 { grid-column:span 4;grid-row:6/10 }
+.home-page-feedback .home-page-feedback-item-4 { grid-column:span 4;grid-row:5/10 }
+.home-page-feedback .home-page-feedback-item-5 { grid-column:span 4;grid-row:4/10 }
+.integration-powerful { width:58%;aspect-ratio:1/1;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) }
+.integration-powerful .integration-powerful-wrapper { width:100%;aspect-ratio:1/1;opacity:.8;border-radius:50%;background:linear-gradient(119deg,color(display-p3 .871 .871 .871 / .4) 19.3%,color(display-p3 .8749 .8749 .8749 / .2) 100%);display:flex;align-items:center;justify-content:center }
+.integration-powerful .integration-powerful-wrapper .integration-powerful-inner { width:78%;aspect-ratio:1/1;border-radius:50%;background:linear-gradient(90deg,color(display-p3 .892 .892 .892 / .91) -.26%,color(display-p3 .9121 .9121 .9121 / .4) 99.64%);opacity:.8 }
+.integration-powerful .icon-webcake { width:46%;aspect-ratio:1/1;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) }
+.integration-powerful .integration-powerful-rotate { width:100%;height:100%;border-radius:50%;top:0;left:0;position:absolute;animation:integration-rotate 14s linear infinite }
+.integration-powerful .integration-powerful-rotate .icon { position:absolute;width:25%;animation:integration-rotate 600s linear infinite }
+.integration-powerful .integration-powerful-rotate .icon-pos { top:5%;left:5% }
+.integration-powerful .integration-powerful-rotate .icon-truck { top:4%;right:6%;opacity:.95;filter:drop-shadow(2.064px 6.193px 12.386px rgba(255,196,3,.4));filter:drop-shadow(2.064px 6.193px 12.386px color(display-p3 1 .7793 .2702 / .4)) }
+.integration-powerful .integration-powerful-rotate .icon-pay { bottom:5%;left:5% }
+.integration-powerful .integration-powerful-rotate .icon-home { bottom:5%;right:5% }
+.home-page-information .show-animation { transform:translateY(50%);opacity:0;animation:show-animation .8s ease .8s forwards }
+@keyframes show-animation { 0%{opacity:0;transform:translateY(50%)}to{opacity:1;transform:translateY(0)} }
+.home-page-information .show-card-animation-left { animation:show-card-animation-left var(--time) ease var(--delay, 0s) forwards;opacity:0;transform:translate(50%) translateY(var(--translateY, 0)) }
+@keyframes show-card-animation-left { 0%{opacity:0;transform:translate(50%) translateY(var(--translateY, 0))}to{opacity:1;transform:translate(0) translateY(var(--translateY, 0))} }
+.home-page-information .show-card-animation-right { animation:show-card-animation-right var(--time) ease var(--delay, 0s) forwards;opacity:0;transform:translate(-50%) translateY(var(--translateY, 0)) }
+@keyframes show-card-animation-right { 0%{opacity:0;transform:translate(-50%) translateY(var(--translateY, 0))}to{opacity:1;transform:translate(0) translateY(var(--translateY, 0))} }
+[data-visible] .image-drag { transition:transform .5s ease,opacity .5s ease;opacity:0;transform:translate(-100%,50%) scale(.5) }
+.data-visible[data-visible] .image-drag { opacity:1;transform:translate(0) scale(1) }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom { bottom:-40px }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom .slick-slide { height:100% }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom li { width:8px;height:8px }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom li button { height:8px;width:8px;border-radius:50px;background:var(--color-bg-neutral-strong) }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom li.slick-active { width:80px }
+.home-page-feedback-carousel .slick-dots.slick-dots-bottom li.slick-active button { width:80px;background:var(--color-bg-brand) }
+@keyframes logo-anim { 0%{transform:translate(0)}50%{transform:translateY(-5px)}to{transform:translateY(0)} }
+@keyframes show-product { 0%{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:translateY(0)} }
+@keyframes rotate { 0%{transform:rotate(0)}to{transform:rotate(360deg)} }
+.storecake--btn--on--top .button--on--top { width:53px;height:53px;border:unset;border-radius:50%;box-shadow:1px 1px 10px 2px #0003;background:#fff;cursor:pointer }
+.storecake--btn--on--top .button--on--top svg { fill:#108b67 }
